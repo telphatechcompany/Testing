@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lavender">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>VASTRA — The Soul of Indian Fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════
+   THEME ENGINE — 6 complete palettes
+═══════════════════════════════════════════════════════ */
+[data-theme="lavender"]{
+  --p1:#7C5CBF;--p2:#5A3D8A;--p3:#3B2460;--p4:#2A1847;
+  --s1:#C9B8FF;--s2:#EDE5FF;--s3:#F5F0FF;--s4:#FAF8FF;
+  --acc:#D4A7FF;--acc2:#FF9ED2;--gold:#C9A84C;
+  --bg:#F5F0FF;--bg2:#EDE5FF;--bg3:#E0D5FF;
+  --surface:rgba(255,255,255,0.82);--glass:rgba(245,240,255,0.55);
+  --border:rgba(124,92,191,0.2);--border2:rgba(124,92,191,0.08);
+  --shadow:rgba(90,61,138,0.18);--shadow2:rgba(90,61,138,0.08);
+  --text:#2D1B4E;--text2:#6B5A8A;--text3:#9B88BA;--text4:#BDB0D4;
+  --nav:rgba(245,240,255,0.92);--overlay:rgba(43,24,71,0.75);
+  --glow:rgba(124,92,191,0.35);--particle:#9B7EF5;
+  --grad1:linear-gradient(135deg,#3B2460,#7C5CBF,#C9B8FF);
+  --grad2:linear-gradient(135deg,#5A3D8A,#9B7EF5);
+  --card-hover:rgba(124,92,191,0.06);
+}
+[data-theme="redbrown"]{
+  --p1:#A0522D;--p2:#7A3B1E;--p3:#5C2810;--p4:#3D1A08;
+  --s1:#DBA98A;--s2:#F5E0CC;--s3:#FAF0E8;--s4:#FDF8F4;
+  --acc:#CC7A4A;--acc2:#FFB680;--gold:#C9A84C;
+  --bg:#FAF0E8;--bg2:#F5E0CC;--bg3:#EECDB0;
+  --surface:rgba(255,255,255,0.85);--glass:rgba(250,240,232,0.6);
+  --border:rgba(160,82,45,0.22);--border2:rgba(160,82,45,0.08);
+  --shadow:rgba(122,59,30,0.2);--shadow2:rgba(122,59,30,0.08);
+  --text:#3A1C0A;--text2:#7A4520;--text3:#B07050;--text4:#D0A080;
+  --nav:rgba(250,240,232,0.93);--overlay:rgba(61,26,8,0.78);
+  --glow:rgba(160,82,45,0.4);--particle:#CC7A4A;
+  --grad1:linear-gradient(135deg,#5C2810,#A0522D,#DBA98A);
+  --grad2:linear-gradient(135deg,#7A3B1E,#CC7A4A);
+  --card-hover:rgba(160,82,45,0.06);
+}
+[data-theme="beige"]{
+  --p1:#B59A7A;--p2:#8C7355;--p3:#6A5440;--p4:#4A3828;
+  --s1:#E8D9C4;--s2:#F5EDE0;--s3:#FBF7F2;--s4:#FEFCF9;
+  --acc:#D4B896;--acc2:#F0CDA0;--gold:#C9A84C;
+  --bg:#FBF7F2;--bg2:#F5EDE0;--bg3:#EDE0CC;
+  --surface:rgba(255,255,255,0.88);--glass:rgba(251,247,242,0.65);
+  --border:rgba(181,154,122,0.22);--border2:rgba(181,154,122,0.08);
+  --shadow:rgba(140,115,85,0.16);--shadow2:rgba(140,115,85,0.06);
+  --text:#3A2E22;--text2:#7A6652;--text3:#AE9880;--text4:#CEC0A8;
+  --nav:rgba(251,247,242,0.95);--overlay:rgba(74,56,40,0.78);
+  --glow:rgba(181,154,122,0.4);--particle:#D4B896;
+  --grad1:linear-gradient(135deg,#6A5440,#B59A7A,#E8D9C4);
+  --grad2:linear-gradient(135deg,#8C7355,#D4B896);
+  --card-hover:rgba(181,154,122,0.06);
+}
+[data-theme="rose"]{
+  --p1:#C2607A;--p2:#A04060;--p3:#7A2845;--p4:#551830;
+  --s1:#F5C0CF;--s2:#FDE8EE;--s3:#FFF3F6;--s4:#FFFAFE;
+  --acc:#F090AA;--acc2:#FFB8CC;--gold:#C9A84C;
+  --bg:#FFF3F6;--bg2:#FDE8EE;--bg3:#FAD0DC;
+  --surface:rgba(255,255,255,0.87);--glass:rgba(255,243,246,0.62);
+  --border:rgba(194,96,122,0.2);--border2:rgba(194,96,122,0.07);
+  --shadow:rgba(160,64,96,0.18);--shadow2:rgba(160,64,96,0.07);
+  --text:#3A1525;--text2:#8A4560;--text3:#C08090;--text4:#E0B0BC;
+  --nav:rgba(255,243,246,0.93);--overlay:rgba(85,24,48,0.78);
+  --glow:rgba(194,96,122,0.38);--particle:#F090AA;
+  --grad1:linear-gradient(135deg,#7A2845,#C2607A,#F5C0CF);
+  --grad2:linear-gradient(135deg,#A04060,#F090AA);
+  --card-hover:rgba(194,96,122,0.06);
+}
+[data-theme="sage"]{
+  --p1:#5F7A60;--p2:#3F5A40;--p3:#2A3D2C;--p4:#1A2C1C;
+  --s1:#B8CEB9;--s2:#DFF0E0;--s3:#F2FAF2;--s4:#FAFFFE;
+  --acc:#8CBF8E;--acc2:#A8D9AA;--gold:#C9A84C;
+  --bg:#F2FAF2;--bg2:#DFF0E0;--bg3:#C8E4CA;
+  --surface:rgba(255,255,255,0.87);--glass:rgba(242,250,242,0.62);
+  --border:rgba(95,122,96,0.2);--border2:rgba(95,122,96,0.07);
+  --shadow:rgba(63,90,64,0.16);--shadow2:rgba(63,90,64,0.06);
+  --text:#1A2E1C;--text2:#4A6A4C;--text3:#88A88A;--text4:#B8CEB9;
+  --nav:rgba(242,250,242,0.94);--overlay:rgba(26,44,28,0.78);
+  --glow:rgba(95,122,96,0.38);--particle:#8CBF8E;
+  --grad1:linear-gradient(135deg,#2A3D2C,#5F7A60,#B8CEB9);
+  --grad2:linear-gradient(135deg,#3F5A40,#8CBF8E);
+  --card-hover:rgba(95,122,96,0.06);
+}
+[data-theme="midnight"]{
+  --p1:#4A6FA5;--p2:#2E4F80;--p3:#1A3060;--p4:#0E2040;
+  --s1:#9AB8E0;--s2:#D0E4F8;--s3:#EAF3FD;--s4:#F5FAFF;
+  --acc:#7BA8D8;--acc2:#A8CCEE;--gold:#C9A84C;
+  --bg:#EAF3FD;--bg2:#D0E4F8;--bg3:#B8D4F0;
+  --surface:rgba(255,255,255,0.87);--glass:rgba(234,243,253,0.62);
+  --border:rgba(74,111,165,0.2);--border2:rgba(74,111,165,0.07);
+  --shadow:rgba(46,79,128,0.18);--shadow2:rgba(46,79,128,0.06);
+  --text:#0F1E3A;--text2:#3A5580;--text3:#7090B8;--text4:#A8C0D8;
+  --nav:rgba(234,243,253,0.94);--overlay:rgba(14,32,64,0.8);
+  --glow:rgba(74,111,165,0.4);--particle:#7BA8D8;
+  --grad1:linear-gradient(135deg,#1A3060,#4A6FA5,#9AB8E0);
+  --grad2:linear-gradient(135deg,#2E4F80,#7BA8D8);
+  --card-hover:rgba(74,111,165,0.06);
+}
+
+/* ═══════════════════════════════════════════════════════
+   RESET & BASE
+═══════════════════════════════════════════════════════ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;cursor:none;transition:background .6s,color .4s}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-thumb{background:var(--p1);border-radius:2px}
+::-webkit-scrollbar-track{background:transparent}
+a{text-decoration:none;color:inherit}
+button{cursor:none;font-family:'Outfit',sans-serif}
+img{max-width:100%;display:block}
+
+/* ═══════════════════════════════════════════════════════
+   CURSOR SYSTEM — magnetic, morphing
+═══════════════════════════════════════════════════════ */
+.cursor-dot{position:fixed;top:0;left:0;width:8px;height:8px;background:var(--p1);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:background .3s,width .3s,height .3s,border-radius .3s;mix-blend-mode:multiply}
+.cursor-ring{position:fixed;top:0;left:0;width:36px;height:36px;border:1.5px solid var(--p1);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .3s,height .3s,border-color .3s,border-radius .3s,opacity .3s;opacity:.5}
+.cursor-trail{position:fixed;pointer-events:none;z-index:9997;border-radius:50%;background:var(--particle);opacity:0;transition:opacity .1s}
+body:has(a:hover) .cursor-dot,.cursor-dot.big{width:14px;height:14px;background:var(--acc)}
+body:has(button:hover) .cursor-ring{width:52px;height:52px;border-color:var(--acc2)}
+
+/* ═══════════════════════════════════════════════════════
+   PARTICLE CANVAS
+═══════════════════════════════════════════════════════ */
+#particleCanvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.35}
+
+/* ═══════════════════════════════════════════════════════
+   UTILITY BAR
+═══════════════════════════════════════════════════════ */
+.ubar{
+  background:var(--grad2);padding:8px 48px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-size:11px;color:rgba(255,255,255,.85);letter-spacing:.5px;
+  position:relative;overflow:hidden;z-index:200;
+}
+.ubar::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.06),transparent);animation:shimmer-bar 3s infinite}
+@keyframes shimmer-bar{0%{transform:translateX(-100%)}100%{transform:translateX(200%)}}
+.ubar-track{flex:1;overflow:hidden;margin:0 24px;mask-image:linear-gradient(to right,transparent,black 10%,black 90%,transparent)}
+.ubar-inner{display:flex;gap:60px;white-space:nowrap;animation:umar 32s linear infinite}
+@keyframes umar{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ubar-item{display:flex;align-items:center;gap:6px}
+.ubar-dot{width:4px;height:4px;background:rgba(255,255,255,.6);border-radius:50%}
+.lang-grp{display:flex;gap:4px}
+.lbtn{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:rgba(255,255,255,.85);padding:3px 11px;border-radius:10px;
+  font-size:10px;font-weight:700;cursor:none;transition:all .2s;letter-spacing:.8px;
+}
+.lbtn:hover,.lbtn.on{background:rgba(255,255,255,.28);color:#fff;transform:translateY(-1px)}
+
+/* ═══════════════════════════════════════════════════════
+   NAVBAR — glassmorphism + animated
+═══════════════════════════════════════════════════════ */
+.nav-wrap{position:sticky;top:0;z-index:300}
+nav{
+  background:var(--nav);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);
+  border-bottom:1px solid var(--border);
+  transition:background .5s,box-shadow .3s;
+  position:relative;overflow:hidden;
+}
+nav::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--grad2);transform-origin:left;
+  transform:scaleX(0);transition:transform .8s ease;
+}
+nav.scrolled::before{transform:scaleX(1)}
+nav.scrolled{box-shadow:0 4px 40px var(--shadow2)}
+.nav-top{display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:64px}
+.logo{
+  font-family:'Cormorant Garamond',serif;
+  font-size:28px;font-weight:700;color:var(--p2);letter-spacing:4px;cursor:none;
+  position:relative;display:flex;align-items:center;gap:4px;
+  transition:all .3s;
+}
+.logo::after{
+  content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;
+  background:var(--grad2);transform:scaleX(0);transition:transform .3s;
+}
+.logo:hover::after{transform:scaleX(1)}
+.logo-em{color:var(--acc);font-style:italic}
+.logo-dot{width:6px;height:6px;background:var(--acc2);border-radius:50%;margin-left:2px;animation:logo-pulse 2s infinite}
+@keyframes logo-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.7}}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{
+  font-size:13px;font-weight:500;color:var(--text2);letter-spacing:.4px;
+  padding:5px 0;border-bottom:2px solid transparent;transition:all .25s;
+  position:relative;
+}
+.nav-links a::after{
+  content:attr(data-text);position:absolute;left:0;top:0;
+  color:var(--p1);clip-path:inset(0 100% 0 0);transition:clip-path .4s cubic-bezier(.77,0,.175,1);
+  font-weight:600;
+}
+.nav-links a:hover::after{clip-path:inset(0 0% 0 0)}
+.nav-links a:hover{border-bottom-color:var(--acc)}
+.nav-right{display:flex;align-items:center;gap:8px}
+.nb{
+  width:40px;height:40px;border-radius:12px;border:1.5px solid var(--border);
+  background:var(--glass);display:flex;align-items:center;justify-content:center;
+  font-size:16px;cursor:none;position:relative;
+  transition:all .3s cubic-bezier(.34,1.56,.64,1);backdrop-filter:blur(8px);color:var(--text);
+  overflow:hidden;
+}
+.nb::before{content:'';position:absolute;inset:0;background:var(--p1);transform:scale(0);border-radius:50%;transition:transform .4s cubic-bezier(.34,1.56,.64,1);opacity:.1}
+.nb:hover::before{transform:scale(2)}
+.nb:hover{transform:translateY(-3px) scale(1.05);border-color:var(--p1);box-shadow:0 8px 24px var(--shadow)}
+.nb-badge{position:absolute;top:-5px;right:-5px;background:var(--acc2);color:#fff;font-size:8px;font-weight:800;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;animation:badge-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes badge-pop{from{transform:scale(0)}to{transform:scale(1)}}
+.spin-nb{
+  background:var(--grad2);border:none;color:#fff;padding:10px 18px;
+  border-radius:20px;font-size:12px;font-weight:700;cursor:none;
+  letter-spacing:.5px;transition:all .3s;
+  animation:spin-glow 2s ease-in-out infinite;
+}
+@keyframes spin-glow{0%,100%{box-shadow:0 0 0 0 var(--glow)}50%{box-shadow:0 0 0 8px transparent}}
+.spin-nb:hover{transform:scale(1.06) translateY(-2px)}
+.dark-nb{
+  display:flex;align-items:center;gap:5px;background:var(--glass);
+  border:1.5px solid var(--border);border-radius:20px;padding:7px 14px;
+  cursor:none;font-size:12px;font-weight:600;color:var(--text2);transition:all .25s;
+}
+.dark-nb:hover{background:var(--s2)}
+
+/* DRESS STRIP */
+.dstrip{
+  background:var(--glass);backdrop-filter:blur(16px);border-bottom:1px solid var(--border2);
+  padding:0;overflow:hidden;position:relative;
+}
+.dstrip::before,.dstrip::after{
+  content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none;
+}
+.dstrip::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.dstrip::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.dstrip-inner{display:flex;animation:dsmove 40s linear infinite}
+.dstrip-inner:hover{animation-play-state:paused}
+@keyframes dsmove{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.di{
+  flex-shrink:0;display:flex;align-items:center;gap:10px;
+  padding:9px 20px;cursor:none;border-right:1px solid var(--border2);
+  transition:background .2s;position:relative;overflow:hidden;
+}
+.di::before{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--grad2);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.di:hover::before{transform:scaleX(1)}
+.di:hover{background:var(--card-hover)}
+.di-ico{font-size:22px;transition:transform .3s}
+.di:hover .di-ico{transform:scale(1.2) rotate(-5deg)}
+.di-nm{font-size:12px;font-weight:600;white-space:nowrap;color:var(--text);line-height:1.1}
+.di-pr{font-size:10px;color:var(--p1);font-weight:600}
+
+/* ═══════════════════════════════════════════════════════
+   THEME BAR
+═══════════════════════════════════════════════════════ */
+.theme-bar{
+  background:var(--surface);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);padding:12px 48px;
+  display:flex;align-items:center;gap:16px;
+  position:relative;z-index:100;
+}
+.theme-label{font-size:10px;font-weight:800;color:var(--text3);letter-spacing:2px;text-transform:uppercase;flex-shrink:0}
+.swatches{display:flex;gap:10px;align-items:center}
+.sw{
+  width:26px;height:26px;border-radius:50%;cursor:none;border:3px solid transparent;
+  transition:all .35s cubic-bezier(.34,1.56,.64,1);box-shadow:0 2px 8px rgba(0,0,0,.15);
+  position:relative;
+}
+.sw::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;transition:border-color .3s}
+.sw.on::after{border-color:var(--p1)}
+.sw:hover{transform:scale(1.28) translateY(-2px)}
+.sw.on{transform:scale(1.18)}
+.fest-btn{
+  margin-left:auto;background:var(--grad2);color:#fff;border:none;
+  padding:7px 18px;border-radius:20px;font-size:11px;font-weight:700;cursor:none;
+  letter-spacing:.5px;transition:all .3s;display:flex;align-items:center;gap:6px;
+}
+.fest-btn:hover{transform:scale(1.04) translateY(-1px);box-shadow:0 6px 20px var(--shadow)}
+
+/* ═══════════════════════════════════════════════════════
+   HERO — animated, particle-rich, time-based
+═══════════════════════════════════════════════════════ */
+.hero{
+  min-height:calc(100vh - 148px);position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+.hero-bg{position:absolute;inset:0;z-index:1;background:var(--grad1);transition:background 1.2s ease}
+.hero-noise{
+  position:absolute;inset:0;z-index:2;opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+.hero-mandala{
+  position:absolute;right:-120px;top:50%;transform:translateY(-50%);z-index:2;
+  width:680px;height:680px;opacity:.08;
+  animation:mandala-spin 60s linear infinite;
+}
+.hero-mandala2{
+  position:absolute;right:80px;top:50%;transform:translateY(-50%);z-index:2;
+  width:400px;height:400px;opacity:.06;
+  animation:mandala-spin 40s linear infinite reverse;
+}
+@keyframes mandala-spin{from{transform:translateY(-50%) rotate(0deg)}to{transform:translateY(-50%) rotate(360deg)}}
+.hero-glow{
+  position:absolute;left:10%;top:20%;width:500px;height:500px;z-index:2;
+  background:radial-gradient(circle,rgba(255,255,255,.08),transparent 70%);
+  animation:glow-pulse 4s ease-in-out infinite;
+}
+@keyframes glow-pulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.15);opacity:1}}
+.hero-lines{position:absolute;inset:0;z-index:2;overflow:hidden}
+.hero-line{
+  position:absolute;width:1px;background:linear-gradient(to bottom,transparent,rgba(255,255,255,.15),transparent);
+  animation:line-fall linear infinite;
+}
+@keyframes line-fall{from{transform:translateY(-100%);opacity:0}10%{opacity:1}90%{opacity:1}to{transform:translateY(110vh);opacity:0}}
+.hero-content{
+  position:relative;z-index:10;padding:80px 80px;max-width:680px;
+  animation:hero-in 1.2s cubic-bezier(.23,1,.32,1) both;
+}
+@keyframes hero-in{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+.hero-chip{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:24px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:7px 18px;border-radius:24px;font-size:11px;font-weight:700;
+  color:rgba(255,255,255,.92);letter-spacing:2px;text-transform:uppercase;
+  backdrop-filter:blur(10px);
+  animation:chip-in .8s .2s cubic-bezier(.34,1.56,.64,1) both;
+}
+@keyframes chip-in{from{opacity:0;transform:translateY(16px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}
+.chip-dot{width:6px;height:6px;background:var(--acc);border-radius:50%;animation:blink 1.8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.hero-eye{font-size:11px;font-weight:700;color:rgba(255,255,255,.45);letter-spacing:4px;text-transform:uppercase;margin-bottom:14px;animation:chip-in .8s .3s both}
+.hero-h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(56px,7vw,100px);font-weight:700;
+  line-height:.9;color:#fff;margin-bottom:22px;
+  animation:chip-in .9s .35s both;
+}
+.hero-h1 em{display:block;font-style:italic;color:var(--acc);position:relative}
+.hero-h1 em::after{
+  content:'';position:absolute;bottom:-4px;left:0;width:60%;height:2px;
+  background:linear-gradient(to right,var(--acc),transparent);
+}
+.hero-sub{
+  font-size:15px;color:rgba(255,255,255,.62);line-height:1.8;font-weight:300;
+  max-width:440px;margin-bottom:40px;animation:chip-in .9s .45s both;
+}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:chip-in .9s .55s both}
+.btn-shine{
+  background:rgba(255,255,255,.95);color:var(--p2);border:none;
+  padding:14px 32px;border-radius:6px;font-size:13px;font-weight:700;cursor:none;
+  position:relative;overflow:hidden;transition:all .3s;
+}
+.btn-shine::before{
+  content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);
+  transition:left .5s;
+}
+.btn-shine:hover::before{left:100%}
+.btn-shine:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(0,0,0,.25)}
+.btn-outline-w{
+  background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.32);
+  color:#fff;padding:14px 32px;border-radius:6px;font-size:13px;font-weight:500;
+  cursor:none;transition:all .28s;backdrop-filter:blur(8px);
+}
+.btn-outline-w:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+/* Offer orbit */
+.hero-orbit{
+  position:absolute;right:80px;top:50%;transform:translateY(-50%);z-index:10;cursor:none;
+}
+.orbit-outer{
+  width:170px;height:170px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));
+  border:1px solid rgba(255,255,255,.25);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  backdrop-filter:blur(16px);cursor:none;
+  animation:orbit-float 5s ease-in-out infinite;
+  transition:transform .4s cubic-bezier(.34,1.56,.64,1),box-shadow .4s;
+  position:relative;overflow:hidden;
+}
+.orbit-outer::before{
+  content:'';position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.15),transparent);
+  animation:orbit-rotate 4s linear infinite;
+}
+@keyframes orbit-rotate{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes orbit-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.orbit-outer:hover{transform:scale(1.08) translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.orbit-pct{font-size:46px;font-weight:900;color:#fff;line-height:1;position:relative;z-index:1}
+.orbit-txt{font-size:11px;font-weight:800;color:rgba(255,255,255,.88);letter-spacing:2px;position:relative;z-index:1}
+.orbit-code{font-size:10px;color:rgba(255,255,255,.55);margin-top:2px;position:relative;z-index:1}
+.orbit-caption{text-align:center;margin-top:10px;font-size:10px;color:rgba(255,255,255,.45);letter-spacing:1px;text-transform:uppercase}
+/* Time indicator */
+.hero-time{position:absolute;bottom:32px;left:80px;z-index:10;display:flex;align-items:center;gap:12px}
+.tline{width:100px;height:2px;background:rgba(255,255,255,.15);border-radius:1px;overflow:hidden}
+.tfill{height:100%;background:rgba(255,255,255,.65);border-radius:1px;transition:width 1s ease}
+.tlabel{font-size:10px;color:rgba(255,255,255,.45);letter-spacing:1.5px;text-transform:uppercase}
+/* Floating badges */
+.float-badge{
+  position:absolute;z-index:10;background:rgba(255,255,255,.14);
+  backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:10px 16px;font-size:12px;color:#fff;font-weight:600;
+  animation:float-up 6s ease-in-out infinite;
+}
+.float-badge:nth-child(1){bottom:120px;right:240px;animation-delay:0s}
+.float-badge:nth-child(2){bottom:200px;right:320px;animation-delay:1.5s}
+.float-badge:nth-child(3){bottom:80px;right:160px;animation-delay:3s}
+@keyframes float-up{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+
+/* ═══════════════════════════════════════════════════════
+   SECTIONS
+═══════════════════════════════════════════════════════ */
+.sec{padding:80px 80px;position:relative}
+.sec-eye{font-size:10px;font-weight:800;letter-spacing:3.5px;text-transform:uppercase;color:var(--p1);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.sec-eye::before{content:'';width:22px;height:2px;background:var(--grad2);border-radius:1px}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4.5vw,60px);font-weight:700;line-height:1.06;color:var(--text)}
+.sec-title em{font-style:italic;color:var(--p1)}
+.sec-sub{font-size:14px;color:var(--text2);line-height:1.8;font-weight:300;margin-top:14px;max-width:480px}
+
+/* ═══════════════════════════════════════════════════════
+   PRODUCT GRID — ultra animated cards
+═══════════════════════════════════════════════════════ */
+.products-sec{background:var(--bg);position:relative;overflow:hidden}
+.products-sec::before{content:'';position:absolute;top:-200px;right:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,var(--s2),transparent 70%);z-index:0;pointer-events:none}
+.ph{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:28px;position:relative;z-index:1}
+.view-all-btn{font-size:13px;font-weight:700;color:var(--p1);border-bottom:1.5px solid var(--p1);padding-bottom:2px;cursor:none;transition:all .25s}
+.view-all-btn:hover{gap:12px;color:var(--p2);border-color:var(--p2)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;position:relative;z-index:1}
+.fc{
+  padding:8px 20px;border-radius:24px;border:1.5px solid var(--border);
+  background:var(--surface);font-size:12px;font-weight:600;cursor:none;
+  transition:all .3s cubic-bezier(.34,1.56,.64,1);color:var(--text2);
+  backdrop-filter:blur(8px);position:relative;overflow:hidden;
+}
+.fc::before{content:'';position:absolute;inset:0;background:var(--grad2);opacity:0;transition:opacity .3s}
+.fc:hover::before,.fc.on::before{opacity:1}
+.fc:hover,.fc.on{color:#fff;border-color:transparent;transform:translateY(-2px) scale(1.04);box-shadow:0 8px 24px var(--shadow)}
+.fc span{position:relative;z-index:1}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;z-index:1}
+/* PRODUCT CARD */
+.pc{
+  background:var(--surface);backdrop-filter:blur(14px);border-radius:20px;
+  overflow:hidden;border:1px solid var(--border);
+  transition:all .4s cubic-bezier(.23,1,.32,1);cursor:none;position:relative;
+  transform-style:preserve-3d;
+}
+.pc:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 28px 56px var(--shadow),0 0 0 1px var(--border);border-color:var(--p1)}
+.pc-img{
+  height:258px;display:flex;align-items:center;justify-content:center;
+  font-size:72px;position:relative;overflow:hidden;background:var(--bg2);
+  transition:background .5s;
+}
+.pc-img-inner{position:relative;z-index:1;transition:transform .5s cubic-bezier(.23,1,.32,1);display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.pc:hover .pc-img-inner{transform:scale(1.08) translateY(-4px)}
+.pc-shimmer{
+  position:absolute;inset:0;
+  background:linear-gradient(135deg,transparent 30%,rgba(255,255,255,.2) 50%,transparent 70%);
+  transform:translateX(-100%);transition:transform .6s;
+}
+.pc:hover .pc-shimmer{transform:translateX(100%)}
+.pc-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.65) 0%,rgba(0,0,0,.1) 50%,transparent 100%);
+  opacity:0;transition:opacity .4s;z-index:2;
+}
+.pc:hover .pc-overlay{opacity:1}
+.pc-badge{
+  position:absolute;top:12px;left:12px;font-size:9px;font-weight:800;
+  padding:4px 10px;border-radius:7px;letter-spacing:.8px;text-transform:uppercase;
+  z-index:3;backdrop-filter:blur(8px);animation:badge-in .4s cubic-bezier(.34,1.56,.64,1);
+}
+.pc-wish{
+  position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;
+  background:var(--surface);border:1.5px solid var(--border);font-size:15px;
+  cursor:none;transition:all .3s cubic-bezier(.34,1.56,.64,1);
+  display:flex;align-items:center;justify-content:center;z-index:3;backdrop-filter:blur(8px);
+}
+.pc-wish:hover,.pc-wish.on{background:var(--acc2);border-color:var(--acc2);transform:scale(1.15)}
+.pc-try{
+  position:absolute;bottom:14px;left:50%;transform:translateX(-50%) translateY(6px);
+  background:rgba(255,255,255,.95);color:var(--p2);font-size:11px;font-weight:700;
+  padding:8px 18px;border-radius:16px;border:none;cursor:none;opacity:0;
+  transition:all .35s;white-space:nowrap;z-index:4;letter-spacing:.3px;
+}
+.pc:hover .pc-try{opacity:1;transform:translateX(-50%) translateY(0)}
+.pc-info{padding:15px}
+.pc-clrs{display:flex;gap:5px;margin-bottom:9px}
+.clr{width:14px;height:14px;border-radius:50%;cursor:none;border:2px solid transparent;transition:all .2s}
+.clr:hover,.clr.on{border-color:var(--p2);transform:scale(1.25)}
+.pc-name{font-weight:600;font-size:14px;color:var(--text);margin-bottom:2px;transition:color .2s}
+.pc:hover .pc-name{color:var(--p1)}
+.pc-sub{font-size:11px;color:var(--text3);margin-bottom:7px}
+.pc-stars{font-size:11px;color:#F59E0B;margin-bottom:8px;letter-spacing:1px;position:relative;display:flex;align-items:center;gap:6px}
+.pc-rating{font-size:10px;color:var(--text3);font-weight:500}
+.pc-bot{display:flex;align-items:center;justify-content:space-between}
+.pc-price{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:700;color:var(--p1)}
+.pc-old{font-size:11px;color:var(--text3);text-decoration:line-through;font-family:'Outfit',sans-serif;margin-right:3px}
+.pc-add{
+  background:var(--grad2);color:#fff;border:none;width:34px;height:34px;
+  border-radius:10px;font-size:17px;cursor:none;transition:all .3s cubic-bezier(.34,1.56,.64,1);
+  display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;
+}
+.pc-add::before{content:'';position:absolute;inset:0;background:rgba(255,255,255,.2);transform:scale(0);border-radius:50%;transition:transform .3s}
+.pc-add:hover::before{transform:scale(2)}
+.pc-add:hover{transform:scale(1.15) rotate(5deg);box-shadow:0 6px 20px var(--shadow)}
+
+/* ═══════════════════════════════════════════════════════
+   ANIMATED FESTIVE BANNER
+═══════════════════════════════════════════════════════ */
+.fest-sec{padding:0 80px 80px;position:relative;z-index:1}
+.fest-card{
+  background:var(--grad1);border-radius:24px;padding:56px 68px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:relative;overflow:hidden;
+}
+.fest-card::before{
+  content:'';position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='20' fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1'/%3E%3C/svg%3E");
+  animation:fest-drift 20s linear infinite;
+}
+@keyframes fest-drift{from{background-position:0 0}to{background-position:60px 60px}}
+.fest-glow{
+  position:absolute;width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.1),transparent 70%);
+  top:50%;left:30%;transform:translate(-50%,-50%);
+  animation:glow-pulse 5s ease-in-out infinite;pointer-events:none;z-index:0;
+}
+.fest-left{position:relative;z-index:1}
+.fest-chip{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:rgba(255,255,255,.9);font-size:10px;font-weight:800;padding:5px 14px;border-radius:16px;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px}
+.fest-h2{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:700;color:#fff;line-height:1.08;margin-bottom:10px}
+.fest-h2 em{color:var(--acc);font-style:italic}
+.fest-p{color:rgba(255,255,255,.6);font-size:14px;margin-bottom:28px;font-weight:300;line-height:1.6}
+.fest-right{position:relative;z-index:1;text-align:center}
+.lanterns{font-size:52px;display:flex;gap:16px;margin-bottom:16px}
+.lantern{animation:lantern-sw 3s ease-in-out infinite}
+.lantern:nth-child(2){animation-delay:.5s;animation-direction:alternate-reverse}
+.lantern:nth-child(3){animation-delay:1s}
+@keyframes lantern-sw{0%,100%{transform:rotate(-6deg) scale(1)}50%{transform:rotate(6deg) scale(1.06)}}
+.cdown{display:flex;gap:10px}
+.cd-box{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;min-width:62px;text-align:center;border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(8px);transition:all .3s}
+.cd-box:hover{background:rgba(255,255,255,.2)}
+.cd-n{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;color:#fff;line-height:1}
+.cd-l{font-size:9px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1px;margin-top:3px}
+
+/* TRUST BAR */
+.trust{background:var(--grad2);padding:16px 80px;display:flex;justify-content:space-between;align-items:center;position:relative;overflow:hidden}
+.trust::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.04),transparent);animation:shimmer-bar 4s infinite}
+.ti{display:flex;align-items:center;gap:10px;color:#fff;font-size:13px;font-weight:500;transition:transform .2s}
+.ti:hover{transform:translateY(-2px)}
+.ti-ic{font-size:20px;animation:ti-bounce 3s ease-in-out infinite}
+@keyframes ti-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.ti:nth-child(1) .ti-ic{animation-delay:0s}
+.ti:nth-child(2) .ti-ic{animation-delay:.5s}
+.ti:nth-child(3) .ti-ic{animation-delay:1s}
+.ti:nth-child(4) .ti-ic{animation-delay:1.5s}
+.tdiv{width:1px;height:24px;background:rgba(255,255,255,.2)}
+
+/* WEATHER SECTION */
+.weather-sec{padding:80px;background:var(--bg2);position:relative;overflow:hidden}
+.weather-sec::before{content:'';position:absolute;bottom:-100px;left:-100px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,var(--s1),transparent 70%);opacity:.5;z-index:0}
+.wgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start;position:relative;z-index:1}
+.wcard{
+  background:var(--grad1);border-radius:22px;padding:28px;color:#fff;
+  position:relative;overflow:hidden;transition:transform .4s;
+}
+.wcard:hover{transform:translateY(-4px)}
+.wcard::after{content:'';position:absolute;right:-30px;top:-30px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.06);z-index:0}
+.w-ic{font-size:68px;position:absolute;right:20px;top:18px;opacity:.2;z-index:1;animation:w-float 4s ease-in-out infinite}
+@keyframes w-float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-8px) rotate(8deg)}}
+.w-city{font-size:10px;text-transform:uppercase;letter-spacing:2.5px;color:rgba(255,255,255,.5);margin-bottom:4px;position:relative;z-index:2}
+.w-temp{font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:700;line-height:1;position:relative;z-index:2}
+.w-temp small{font-size:24px;font-weight:400}
+.w-desc{font-size:12px;color:rgba(255,255,255,.55);margin:3px 0 20px;position:relative;z-index:2}
+.w-dets{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:relative;z-index:2}
+.w-det{background:rgba(255,255,255,.1);border-radius:10px;padding:10px;transition:background .2s}
+.w-det:hover{background:rgba(255,255,255,.18)}
+.w-dl{font-size:9px;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:1px}
+.w-dv{font-size:15px;font-weight:700;margin-top:2px}
+.ai-adv{margin-top:14px;padding:12px;background:rgba(255,255,255,.08);border-radius:10px;border-left:3px solid var(--acc);position:relative;z-index:2}
+.ai-adv-icon{font-size:12px;margin-bottom:3px}
+.ai-adv p{font-size:12px;color:rgba(255,255,255,.68);line-height:1.55}
+.sugg-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sc{
+  border:1.5px solid var(--border);border-radius:16px;padding:16px;cursor:none;
+  transition:all .35s cubic-bezier(.23,1,.32,1);background:var(--surface);backdrop-filter:blur(10px);
+  position:relative;overflow:hidden;
+}
+.sc::before{content:'';position:absolute;inset:0;background:var(--card-hover);opacity:0;transition:opacity .3s}
+.sc:hover::before{opacity:1}
+.sc:hover{border-color:var(--p1);transform:translateY(-4px) scale(1.02);box-shadow:0 12px 32px var(--shadow)}
+.sc-em{font-size:30px;margin-bottom:8px;transition:transform .3s}
+.sc:hover .sc-em{transform:scale(1.2) rotate(-8deg)}
+.sc-nm{font-size:13px;font-weight:700;color:var(--text);margin-bottom:3px;position:relative;z-index:1}
+.sc-rs{font-size:11px;color:var(--text2);line-height:1.4;position:relative;z-index:1}
+.sc-pr{font-size:15px;font-weight:700;color:var(--p1);margin-top:9px;font-family:'Cormorant Garamond',serif;position:relative;z-index:1}
+
+/* ═══════════════════════════════════════════════════════
+   MODALS — glassmorphism animated
+═══════════════════════════════════════════════════════ */
+.modal-ov{
+  display:none;position:fixed;inset:0;background:var(--overlay);
+  z-index:600;align-items:center;justify-content:center;backdrop-filter:blur(10px);
+}
+.modal-ov.open{display:flex}
+.mbox{
+  background:var(--surface);backdrop-filter:blur(30px);border-radius:24px;
+  padding:36px;width:90%;max-width:500px;box-shadow:0 32px 80px rgba(0,0,0,.3);
+  border:1px solid var(--border);position:relative;
+  animation:mbox-in .4s cubic-bezier(.34,1.56,.64,1) both;max-height:90vh;overflow-y:auto;
+}
+@keyframes mbox-in{from{opacity:0;transform:scale(.86) translateY(20px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.mclose{position:absolute;top:14px;right:16px;background:none;border:none;font-size:24px;cursor:none;color:var(--text3);transition:all .2s;line-height:1}
+.mclose:hover{color:var(--text);transform:rotate(90deg)}
+/* TRYON */
+.tryon-header{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--text);margin-bottom:4px}
+.tryon-sub{font-size:12px;color:var(--text2);margin-bottom:20px}
+.ttabs{display:flex;gap:4px;background:var(--bg2);border-radius:12px;padding:4px;margin-bottom:20px}
+.ttab{flex:1;padding:9px;border:none;border-radius:9px;font-size:12px;font-weight:600;cursor:none;background:transparent;color:var(--text2);transition:all .3s;position:relative;overflow:hidden}
+.ttab::before{content:'';position:absolute;inset:0;background:var(--grad2);opacity:0;transition:opacity .3s;border-radius:9px}
+.ttab.on::before{opacity:1}
+.ttab.on{color:#fff}
+.ttab span{position:relative;z-index:1}
+.uzone{border:2px dashed var(--border);border-radius:16px;padding:44px 20px;text-align:center;cursor:none;transition:all .3s;position:relative;overflow:hidden}
+.uzone::before{content:'';position:absolute;inset:0;background:var(--card-hover);opacity:0;transition:opacity .3s}
+.uzone:hover::before{opacity:1}
+.uzone:hover,.uzone.drag{border-color:var(--p1);background:var(--s2)}
+.uzone-icon{font-size:46px;margin-bottom:12px;transition:transform .4s}
+.uzone:hover .uzone-icon{transform:scale(1.1) translateY(-4px)}
+.uzone-txt{font-size:13px;color:var(--text2);margin-bottom:4px}
+.uzone-txt strong{color:var(--p1)}
+.uzone-sub{font-size:11px;color:var(--text3)}
+.outfit-label{font-size:10px;font-weight:800;color:var(--text2);letter-spacing:1.5px;text-transform:uppercase;margin:18px 0 8px}
+.ochips{display:flex;flex-wrap:wrap;gap:7px}
+.ochip{padding:7px 14px;border-radius:20px;border:1.5px solid var(--border);background:var(--glass);color:var(--text2);font-size:12px;font-weight:500;cursor:none;transition:all .25s}
+.ochip:hover,.ochip.on{border-color:var(--p1);background:var(--s2);color:var(--p1)}
+.try-result{margin-top:16px;padding:16px;background:var(--bg2);border-radius:14px;display:none}
+.try-result.show{display:block;animation:chip-in .4s ease}
+.try-hd{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.try-dot{width:7px;height:7px;background:var(--p1);border-radius:50%;animation:blink 1.4s infinite}
+.try-lbl{font-size:12px;font-weight:700;color:var(--p1)}
+.try-body{font-size:13px;color:var(--text2);line-height:1.65}
+.tryon-btn{width:100%;background:var(--grad2);color:#fff;border:none;padding:14px;border-radius:12px;font-size:13px;font-weight:700;cursor:none;margin-top:16px;transition:all .3s;letter-spacing:.4px;position:relative;overflow:hidden}
+.tryon-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transform:translateX(-100%);transition:transform .6s}
+.tryon-btn:hover::before{transform:translateX(100%)}
+.tryon-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+/* LOGIN */
+.mlogo{text-align:center;margin-bottom:18px}
+.mlogo-ico{font-size:40px;margin-bottom:6px;animation:logo-pulse 2s infinite}
+.mlogo-ttl{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--text)}
+.mtabs{display:flex;gap:4px;background:var(--bg2);border-radius:12px;padding:4px;margin-bottom:22px}
+.mtab{flex:1;padding:9px;border:none;border-radius:9px;font-size:12px;font-weight:600;cursor:none;background:transparent;color:var(--text2);transition:all .3s;position:relative;overflow:hidden}
+.mtab::before{content:'';position:absolute;inset:0;background:var(--grad2);opacity:0;transition:opacity .3s;border-radius:9px}
+.mtab.on::before{opacity:1}
+.mtab.on{color:#fff}
+.mtab span{position:relative;z-index:1}
+.fg{display:flex;flex-direction:column;gap:5px;margin-bottom:13px}
+.fg label{font-size:10px;font-weight:800;color:var(--text2);letter-spacing:.8px;text-transform:uppercase}
+.fg input{
+  border:1.5px solid var(--border);border-radius:10px;padding:12px 14px;
+  font-size:13px;font-family:'Outfit',sans-serif;outline:none;
+  transition:all .25s;background:var(--glass);color:var(--text);backdrop-filter:blur(8px);
+}
+.fg input:focus{border-color:var(--p1);background:var(--surface);box-shadow:0 0 0 3px var(--glow)}
+.mbtn{width:100%;background:var(--grad2);color:#fff;border:none;padding:14px;border-radius:12px;font-size:13px;font-weight:700;cursor:none;transition:all .3s;letter-spacing:.3px;margin-top:4px;position:relative;overflow:hidden}
+.mbtn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);transition:left .5s}
+.mbtn:hover::before{left:100%}
+.mbtn:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+.mor{text-align:center;color:var(--text3);font-size:11px;margin:12px 0;position:relative}
+.mor::before,.mor::after{content:'';position:absolute;top:50%;width:36%;height:1px;background:var(--border)}
+.mor::before{left:0}.mor::after{right:0}
+.gbtn{width:100%;background:var(--glass);border:1.5px solid var(--border);border-radius:12px;padding:12px;font-size:13px;font-weight:600;cursor:none;display:flex;align-items:center;justify-content:center;gap:9px;color:var(--text);transition:all .25s;backdrop-filter:blur(8px)}
+.gbtn:hover{background:var(--s2)}
+.guest-hint{text-align:center;margin-top:14px;font-size:11px;color:var(--text3)}
+.guest-hint a{color:var(--p1);cursor:none;font-weight:600}
+/* SPIN */
+.spin-hd{text-align:center;margin-bottom:16px}
+.spin-ttl{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--text);margin-bottom:4px}
+.spin-sub-txt{font-size:12px;color:var(--text2)}
+.wheel-wrap{width:260px;height:260px;margin:0 auto 18px;position:relative}
+.wheel-ptr{position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:28px;z-index:5;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3));animation:ptr-bounce .8s ease-in-out infinite}
+@keyframes ptr-bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-4px)}}
+.spin-action-btn{
+  width:100%;background:var(--grad2);color:#fff;border:none;padding:14px;
+  border-radius:12px;font-size:14px;font-weight:700;cursor:none;transition:all .3s;
+  animation:spin-glow 2s infinite;letter-spacing:.5px;position:relative;overflow:hidden;
+}
+.spin-action-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transition:left .5s}
+.spin-action-btn:hover::before{left:100%}
+.spin-action-btn:hover{transform:scale(1.03) translateY(-2px)}
+.spin-action-btn:disabled{opacity:.5;cursor:not-allowed;animation:none;transform:none}
+.sresult{margin-top:16px;padding:18px;background:var(--bg2);border-radius:14px;display:none;text-align:center}
+.sresult.show{display:block;animation:chip-in .5s ease}
+.sr-ttl{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--p2);margin-bottom:5px}
+.sr-sub{font-size:12px;color:var(--text2);margin-bottom:12px}
+.sr-code{display:inline-block;background:var(--grad2);color:#fff;padding:9px 22px;border-radius:9px;font-weight:800;letter-spacing:2.5px;font-size:14px;cursor:none;transition:all .3s;box-shadow:0 4px 16px var(--shadow)}
+.sr-code:hover{transform:scale(1.04);box-shadow:0 8px 24px var(--shadow)}
+/* FESTIVAL PANEL */
+.fest-panel{position:fixed;top:0;right:-360px;width:360px;height:100vh;background:var(--surface);backdrop-filter:blur(24px);border-left:1px solid var(--border);z-index:500;display:flex;flex-direction:column;box-shadow:-8px 0 48px rgba(0,0,0,.15);transition:right .45s cubic-bezier(.23,1,.32,1)}
+.fest-panel.open{right:0}
+.fp-hd{padding:22px 26px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.fp-hd h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--text)}
+.fp-x{background:none;border:none;font-size:22px;cursor:none;color:var(--text2);transition:all .2s}
+.fp-x:hover{transform:rotate(90deg);color:var(--text)}
+.fp-body{flex:1;overflow-y:auto;padding:16px}
+.fc-item{padding:16px;border-radius:14px;border:1.5px solid var(--border);margin-bottom:10px;cursor:none;transition:all .3s;background:var(--glass);position:relative;overflow:hidden}
+.fc-item::before{content:'';position:absolute;inset:0;background:var(--card-hover);opacity:0;transition:opacity .3s}
+.fc-item:hover::before{opacity:1}
+.fc-item:hover{border-color:var(--p1);transform:translateX(-4px)}
+.fc-row{display:flex;align-items:center;gap:11px;margin-bottom:7px;position:relative;z-index:1}
+.fc-em{font-size:28px;transition:transform .3s}
+.fc-item:hover .fc-em{transform:scale(1.15) rotate(-5deg)}
+.fc-name{font-size:14px;font-weight:700;color:var(--text)}
+.fc-date{font-size:11px;color:var(--text3)}
+.fc-desc{font-size:12px;color:var(--text2);line-height:1.5;position:relative;z-index:1}
+.fc-swatches{display:flex;gap:6px;margin-top:8px;position:relative;z-index:1}
+.fc-sw{width:14px;height:14px;border-radius:4px;transition:transform .2s}
+.fc-sw:hover{transform:scale(1.3)}
+.fp-foot{padding:16px;border-top:1px solid var(--border);flex-shrink:0}
+.fp-close-btn{width:100%;background:var(--grad2);color:#fff;border:none;padding:12px;border-radius:10px;font-size:13px;font-weight:700;cursor:none;transition:all .3s}
+.fp-close-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px var(--shadow)}
+/* CART */
+.cart-bd{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:590;backdrop-filter:blur(4px)}
+.cart-bd.open{display:block}
+.cart-dr{
+  position:fixed;top:0;right:-420px;width:420px;height:100vh;
+  background:var(--surface);backdrop-filter:blur(28px);border-left:1px solid var(--border);
+  z-index:595;display:flex;flex-direction:column;
+  box-shadow:-8px 0 48px rgba(0,0,0,.18);transition:right .4s cubic-bezier(.23,1,.32,1);
+}
+.cart-dr.open{right:0}
+.cart-hd{padding:20px 22px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.cart-ttl{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--text)}
+.cart-x{background:none;border:none;font-size:22px;cursor:none;color:var(--text2);transition:all .2s}
+.cart-x:hover{transform:rotate(90deg)}
+.cart-items{flex:1;overflow-y:auto;padding:16px}
+.ci{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid var(--border2);transition:all .3s}
+.ci:hover{background:var(--card-hover);border-radius:10px;padding:13px 8px;margin:0 -8px}
+.ci-img{width:68px;height:76px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:32px;flex-shrink:0;background:var(--bg2)}
+.ci-nm{font-weight:600;font-size:13px;color:var(--text);margin-bottom:2px}
+.ci-sb{font-size:11px;color:var(--text3);margin-bottom:8px}
+.ci-qty{display:flex;align-items:center;gap:8px}
+.qb{width:26px;height:26px;border-radius:7px;border:1.5px solid var(--border);background:var(--glass);font-size:14px;cursor:none;color:var(--text);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.qb:hover{background:var(--s1);border-color:var(--p1)}
+.qn{font-size:13px;font-weight:700;color:var(--text);min-width:18px;text-align:center}
+.ci-del{background:none;border:none;cursor:none;font-size:15px;color:var(--text3);transition:all .2s}
+.ci-del:hover{color:#F43F5E;transform:scale(1.15)}
+.ci-pr{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--p1);margin-left:auto}
+.cart-ft{padding:18px;border-top:1px solid var(--border);flex-shrink:0}
+.coup-note{font-size:11px;color:var(--text3);margin-bottom:10px}
+.coup-row{display:flex;gap:8px;margin-bottom:12px}
+.coup-inp{flex:1;border:1.5px solid var(--border);border-radius:10px;padding:10px 13px;font-size:12px;font-family:'Outfit',sans-serif;background:var(--glass);color:var(--text);outline:none;transition:border .2s}
+.coup-inp:focus{border-color:var(--p1)}
+.coup-btn{background:var(--p1);color:#fff;border:none;padding:10px 16px;border-radius:10px;font-size:12px;font-weight:700;cursor:none;transition:all .2s}
+.coup-btn:hover{background:var(--p2)}
+.coup-msg{font-size:11px;min-height:16px;margin-bottom:10px;font-weight:600}
+.cart-tot{display:flex;justify-content:space-between;margin-bottom:14px;font-size:14px;color:var(--text2)}
+.cart-tot strong{color:var(--text);font-size:16px}
+.checkout-btn{width:100%;background:var(--grad2);color:#fff;border:none;padding:15px;border-radius:12px;font-size:14px;font-weight:700;cursor:none;transition:all .3s;position:relative;overflow:hidden}
+.checkout-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);transition:left .5s}
+.checkout-btn:hover::before{left:100%}
+.checkout-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px var(--shadow)}
+/* VOICE */
+.vfab{position:fixed;bottom:100px;right:28px;width:50px;height:50px;border-radius:50%;background:var(--grad2);border:none;cursor:none;z-index:490;box-shadow:0 6px 24px var(--shadow);display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;transition:all .3s}
+.vfab:hover{transform:scale(1.12) translateY(-2px)}
+.vfab.listen{animation:voice-listen 1s infinite}
+@keyframes voice-listen{0%,100%{box-shadow:0 0 0 0 var(--glow)}50%{box-shadow:0 0 0 14px transparent}}
+.vpanel{position:fixed;bottom:162px;right:28px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px;width:268px;box-shadow:0 16px 48px rgba(0,0,0,.18);display:none;backdrop-filter:blur(20px);z-index:489;animation:mbox-in .3s ease}
+.vpanel.open{display:block}
+.vp-title{font-size:13px;font-weight:700;color:var(--text);margin-bottom:6px;display:flex;align-items:center;gap:6px}
+.vp-txt{font-size:12px;color:var(--text2);min-height:34px;line-height:1.55;margin-bottom:10px}
+.vp-cmds{display:flex;flex-wrap:wrap;gap:6px}
+.vcmd{padding:5px 12px;border-radius:11px;background:var(--bg2);color:var(--p1);font-size:11px;font-weight:600;cursor:none;border:1px solid var(--border);transition:all .2s}
+.vcmd:hover{background:var(--s1);transform:translateY(-2px)}
+/* CHAT */
+.cfab{position:fixed;bottom:30px;right:28px;width:54px;height:54px;background:var(--grad2);border:none;border-radius:50%;cursor:none;z-index:490;box-shadow:0 8px 28px var(--shadow);display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;transition:all .3s;position:fixed}
+.cfab:hover{transform:scale(1.1) translateY(-2px)}
+.chat-notif{position:absolute;top:-3px;right:-3px;width:13px;height:13px;background:var(--acc2);border-radius:50%;border:2px solid var(--surface)}
+.cpanel{position:fixed;bottom:96px;right:28px;width:348px;height:470px;background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.2);display:none;flex-direction:column;overflow:hidden;z-index:489;backdrop-filter:blur(24px)}
+.cpanel.open{display:flex;animation:mbox-in .35s ease}
+.chd{background:var(--grad2);padding:15px 18px;display:flex;align-items:center;gap:11px;flex-shrink:0}
+.ch-av{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:20px}
+.ch-nm{font-size:14px;font-weight:700;color:#fff}
+.ch-st{font-size:10px;color:rgba(255,255,255,.65);display:flex;align-items:center;gap:4px}
+.ondot{width:5px;height:5px;background:#4ADE80;border-radius:50%}
+.ch-x{margin-left:auto;background:none;border:none;color:rgba(255,255,255,.7);font-size:20px;cursor:none;transition:all .2s}
+.ch-x:hover{transform:rotate(90deg)}
+.cmsgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:11px;background:var(--bg)}
+.cm{display:flex;flex-direction:column;gap:2px}
+.cm.b{align-self:flex-start}.cm.u{align-self:flex-end}
+.cb{padding:10px 14px;border-radius:14px;font-size:12px;line-height:1.55;max-width:85%}
+.cm.b .cb{background:var(--surface);border:1px solid var(--border);color:var(--text);border-bottom-left-radius:3px}
+.cm.u .cb{background:var(--grad2);color:#fff;border-bottom-right-radius:3px}
+.ct{font-size:9px;color:var(--text4)}
+.cm.u .ct{text-align:right}
+.qrs{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.qr{padding:5px 11px;border-radius:10px;border:1.5px solid var(--border);color:var(--p1);font-size:11px;font-weight:600;cursor:none;background:var(--surface);transition:all .2s}
+.qr:hover{background:var(--p1);color:#fff;border-color:var(--p1);transform:translateY(-2px)}
+.cinp-w{padding:12px;border-top:1px solid var(--border);display:flex;gap:7px;flex-shrink:0}
+.cinp{flex:1;border:1.5px solid var(--border);border-radius:10px;padding:9px 13px;font-size:12px;font-family:'Outfit',sans-serif;outline:none;background:var(--glass);color:var(--text);transition:border .2s}
+.cinp:focus{border-color:var(--p1)}
+.csend{background:var(--grad2);color:#fff;border:none;width:36px;height:36px;border-radius:9px;cursor:none;font-size:14px;display:flex;align-items:center;justify-content:center;transition:all .2s;flex-shrink:0}
+.csend:hover{transform:scale(1.1)}
+.tdots{display:flex;gap:3px;padding:9px 13px;background:var(--surface);border-radius:13px;border:1px solid var(--border);width:fit-content}
+.td{width:5px;height:5px;background:var(--p1);border-radius:50%;animation:td .7s ease-in-out infinite}
+.td:nth-child(2){animation-delay:.13s}.td:nth-child(3){animation-delay:.26s}
+@keyframes td{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+/* FOOTER */
+footer{background:var(--p3);padding:56px 80px 28px;position:relative;overflow:hidden}
+footer::before{content:'';position:absolute;top:-200px;right:-200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.04),transparent 70%);pointer-events:none}
+.ftgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px;position:relative;z-index:1}
+.fb-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--acc);letter-spacing:4px;margin-bottom:14px;display:block;transition:all .3s}
+.fb-logo:hover{letter-spacing:6px}
+.fb-desc{font-size:12px;color:rgba(255,255,255,.35);line-height:1.8;font-weight:300;margin-bottom:20px;max-width:230px}
+.socials{display:flex;gap:8px}
+.soc{width:34px;height:34px;border-radius:9px;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:14px;cursor:none;transition:all .3s;color:rgba(255,255,255,.45)}
+.soc:hover{background:var(--p1);border-color:var(--p1);color:#fff;transform:translateY(-3px) scale(1.1)}
+.fch{font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.fla{display:block;font-size:12px;color:rgba(255,255,255,.35);text-decoration:none;margin-bottom:9px;font-weight:300;transition:all .2s;position:relative;padding-left:0}
+.fla::before{content:'→';position:absolute;left:-14px;opacity:0;transition:all .2s}
+.fla:hover{color:var(--acc);padding-left:14px}
+.fla:hover::before{opacity:1}
+.fbot{border-top:1px solid rgba(255,255,255,.07);padding-top:24px;display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.fbot p{font-size:11px;color:rgba(255,255,255,.22)}
+.pbs{display:flex;gap:7px}
+.pb{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:5px;padding:5px 12px;font-size:10px;color:rgba(255,255,255,.28);transition:all .2s}
+.pb:hover{background:rgba(255,255,255,.12);color:rgba(255,255,255,.5)}
+/* TOAST */
+#toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(60px);background:var(--p3);color:#fff;padding:11px 24px;border-radius:30px;font-size:12px;font-weight:700;z-index:800;transition:all .38s cubic-bezier(.34,1.56,.64,1);opacity:0;white-space:nowrap;box-shadow:0 8px 32px rgba(0,0,0,.3);pointer-events:none;border:1px solid rgba(255,255,255,.1)}
+/* REVEAL */
+.rev{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}
+.rev.in{opacity:1;transform:translateY(0)}
+.rev-left{opacity:0;transform:translateX(-32px);transition:opacity .7s ease,transform .7s ease}
+.rev-left.in{opacity:1;transform:translateX(0)}
+.rev-right{opacity:0;transform:translateX(32px);transition:opacity .7s ease,transform .7s ease}
+.rev-right.in{opacity:1;transform:translateX(0)}
+
+/* ═══════════════════════════════════════════════════════
+   MOBILE — full responsive
+═══════════════════════════════════════════════════════ */
+@media(max-width:1024px){
+  .pgrid{grid-template-columns:repeat(3,1fr)}
+  .ftgrid{grid-template-columns:1fr 1fr}
+  .hero-orbit{right:40px}
+  .hero-content{padding:60px 40px}
+}
+@media(max-width:768px){
+  .ubar{padding:7px 16px}
+  .ubar-track{display:none}
+  .nav-top{padding:0 16px}
+  .nav-links{display:none}
+  .theme-bar{padding:10px 16px;flex-wrap:wrap;gap:10px}
+  .hero{min-height:auto}
+  .hero-content{padding:60px 24px 160px;max-width:100%}
+  .hero-h1{font-size:52px}
+  .hero-orbit{position:static;margin:24px auto 0;display:flex;flex-direction:column;align-items:center;transform:none}
+  .hero{flex-direction:column}
+  .hero-time{left:24px;bottom:20px}
+  .float-badge{display:none}
+  .sec{padding:56px 24px}
+  .pgrid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .fest-card{flex-direction:column;gap:32px;padding:36px 28px}
+  .trust{flex-wrap:wrap;gap:12px;padding:14px 24px;justify-content:center}
+  .tdiv{display:none}
+  .weather-sec{padding:56px 24px}
+  .wgrid{grid-template-columns:1fr}
+  .sugg-grid{grid-template-columns:1fr 1fr}
+  .ftgrid{grid-template-columns:1fr 1fr;gap:28px}
+  footer{padding:40px 24px 20px}
+  .fbot{flex-direction:column;gap:12px;text-align:center}
+  .cart-dr{width:100%;right:-100%}
+  .fest-sec{padding:0 24px 56px}
+  .cpanel{width:calc(100vw - 40px);right:20px}
+  .vpanel{width:calc(100vw - 56px);right:28px}
+  .cfab,.vfab{right:16px}
+  .cfab{bottom:20px}
+  .vfab{bottom:84px}
+}
+@media(max-width:480px){
+  .pgrid{grid-template-columns:1fr 1fr}
+  .pc-img{height:200px;font-size:52px}
+  .hero-h1{font-size:42px}
+  .hero-btns{flex-direction:column;gap:10px}
+  .cdown{gap:6px}
+  .cd-box{padding:8px 10px;min-width:50px}
+}
+</style>
+</head>
+<body>
+<!-- Particle Canvas -->
+<canvas id="particleCanvas"></canvas>
+<!-- Cursors -->
+<div class="cursor-dot" id="curDot"></div>
+<div class="cursor-ring" id="curRing"></div>
+
+<!-- ═══ UTILITY BAR ═══ -->
+<div class="ubar">
+  <span style="flex-shrink:0;font-weight:700;letter-spacing:1px">🪡 VASTRA</span>
+  <div class="ubar-track">
+    <div class="ubar-inner" id="ubarInner">
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Free Shipping ₹999+</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>AI Dress Try-On Live</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Spin & Win — No Login Needed</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Festival Collections</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Free Shipping ₹999+</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>AI Dress Try-On Live</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Spin & Win — No Login Needed</span></div>
+      <div class="ubar-item"><div class="ubar-dot"></div><span>Festival Collections</span></div>
+    </div>
+  </div>
+  <div class="lang-grp">
+    <button class="lbtn on" onclick="setLang('en',this)">EN</button>
+    <button class="lbtn" onclick="setLang('hi',this)">हि</button>
+    <button class="lbtn" onclick="setLang('mr',this)">म</button>
+  </div>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<div class="nav-wrap">
+<nav id="mainNav">
+  <div class="nav-top">
+    <div class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+      VASTRA<span class="logo-em">.</span>
+      <div class="logo-dot"></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" data-text="Men">Men</a></li>
+      <li><a href="#" data-text="Women">Women</a></li>
+      <li><a href="#" data-text="Ethnic">Ethnic</a></li>
+      <li><a href="#" data-text="Western">Western</a></li>
+      <li><a href="#products" data-text="New">New Arrivals</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="dark-nb" onclick="toggleDark()" id="dkBtn">🌙 <span>Dark</span></button>
+      <button class="spin-nb" onclick="openM('spin')">🎡 Spin & Win</button>
+      <div class="nb" onclick="openM('login')" title="Account">👤</div>
+      <div class="nb" onclick="openM('tryon')" title="AI Try-On" style="font-size:11px;font-weight:800;color:var(--p1)">✨AI</div>
+      <div class="nb" onclick="toggleCart()" style="position:relative">🛒<div class="nb-badge" id="cartBdg">2</div></div>
+    </div>
+  </div>
+  <!-- DRESS STRIP -->
+  <div class="dstrip">
+    <div class="dstrip-inner" id="ds">
+      <div class="di"><div class="di-ico">👘</div><div><div class="di-nm">Ethnic Kurta</div><div class="di-pr">₹1,299</div></div></div>
+      <div class="di"><div class="di-ico">👗</div><div><div class="di-nm">Anarkali Set</div><div class="di-pr">₹2,499</div></div></div>
+      <div class="di"><div class="di-ico">🥻</div><div><div class="di-nm">Silk Saree</div><div class="di-pr">₹5,499</div></div></div>
+      <div class="di"><div class="di-ico">🧥</div><div><div class="di-nm">Denim Jacket</div><div class="di-pr">₹1,999</div></div></div>
+      <div class="di"><div class="di-ico">👔</div><div><div class="di-nm">Linen Shirt</div><div class="di-pr">₹999</div></div></div>
+      <div class="di"><div class="di-ico">🩱</div><div><div class="di-nm">Coord Set</div><div class="di-pr">₹1,499</div></div></div>
+      <div class="di"><div class="di-ico">🎩</div><div><div class="di-nm">Sherwani</div><div class="di-pr">₹7,799</div></div></div>
+      <div class="di"><div class="di-ico">👖</div><div><div class="di-nm">Chino Pants</div><div class="di-pr">₹999</div></div></div>
+      <div class="di"><div class="di-ico">🧣</div><div><div class="di-nm">Dupatta</div><div class="di-pr">₹599</div></div></div>
+      <div class="di"><div class="di-ico">🩲</div><div><div class="di-nm">Shorts</div><div class="di-pr">₹799</div></div></div>
+      <div class="di"><div class="di-ico">🥿</div><div><div class="di-nm">Mojari</div><div class="di-pr">₹1,199</div></div></div>
+      <div class="di"><div class="di-ico">💍</div><div><div class="di-nm">Jewellery</div><div class="di-pr">₹2,999</div></div></div>
+      <!-- duplicate for seamless -->
+      <div class="di"><div class="di-ico">👘</div><div><div class="di-nm">Ethnic Kurta</div><div class="di-pr">₹1,299</div></div></div>
+      <div class="di"><div class="di-ico">👗</div><div><div class="di-nm">Anarkali Set</div><div class="di-pr">₹2,499</div></div></div>
+      <div class="di"><div class="di-ico">🥻</div><div><div class="di-nm">Silk Saree</div><div class="di-pr">₹5,499</div></div></div>
+      <div class="di"><div class="di-ico">🧥</div><div><div class="di-nm">Denim Jacket</div><div class="di-pr">₹1,999</div></div></div>
+      <div class="di"><div class="di-ico">👔</div><div><div class="di-nm">Linen Shirt</div><div class="di-pr">₹999</div></div></div>
+      <div class="di"><div class="di-ico">🩱</div><div><div class="di-nm">Coord Set</div><div class="di-pr">₹1,499</div></div></div>
+      <div class="di"><div class="di-ico">🎩</div><div><div class="di-nm">Sherwani</div><div class="di-pr">₹7,799</div></div></div>
+      <div class="di"><div class="di-ico">👖</div><div><div class="di-nm">Chino Pants</div><div class="di-pr">₹999</div></div></div>
+      <div class="di"><div class="di-ico">🧣</div><div><div class="di-nm">Dupatta</div><div class="di-pr">₹599</div></div></div>
+      <div class="di"><div class="di-ico">🩲</div><div><div class="di-nm">Shorts</div><div class="di-pr">₹799</div></div></div>
+      <div class="di"><div class="di-ico">🥿</div><div><div class="di-nm">Mojari</div><div class="di-pr">₹1,199</div></div></div>
+      <div class="di"><div class="di-ico">💍</div><div><div class="di-nm">Jewellery</div><div class="di-pr">₹2,999</div></div></div>
+    </div>
+  </div>
+</nav>
+<!-- THEME BAR -->
+<div class="theme-bar">
+  <span class="theme-label">Theme</span>
+  <div class="swatches">
+    <div class="sw on" style="background:#7C5CBF" data-t="lavender" onclick="applyTheme('lavender',this)" title="Lavender"></div>
+    <div class="sw" style="background:#A0522D" data-t="redbrown" onclick="applyTheme('redbrown',this)" title="Reddish Brown"></div>
+    <div class="sw" style="background:#B59A7A" data-t="beige" onclick="applyTheme('beige',this)" title="Beige"></div>
+    <div class="sw" style="background:#C2607A" data-t="rose" onclick="applyTheme('rose',this)" title="Rose Pink"></div>
+    <div class="sw" style="background:#5F7A60" data-t="sage" onclick="applyTheme('sage',this)" title="Sage Green"></div>
+    <div class="sw" style="background:#4A6FA5" data-t="midnight" onclick="applyTheme('midnight',this)" title="Midnight Blue"></div>
+  </div>
+  <button class="fest-btn" onclick="openFest()">🪔 Festival Themes</button>
+</div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="heroSec">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-noise"></div>
+  <!-- Mandala SVGs -->
+  <svg class="hero-mandala" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="white" stroke-width="1">
+      <circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="140"/><circle cx="200" cy="200" r="100"/><circle cx="200" cy="200" r="60"/>
+      <line x1="20" y1="200" x2="380" y2="200"/><line x1="200" y1="20" x2="200" y2="380"/>
+      <line x1="73" y1="73" x2="327" y2="327"/><line x1="327" y1="73" x2="73" y2="327"/>
+      <polygon points="200,30 370,140 370,260 200,370 30,260 30,140" fill="none"/>
+      <polygon points="200,70 340,150 340,250 200,330 60,250 60,150" fill="none"/>
+    </g>
+  </svg>
+  <svg class="hero-mandala2" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="white" stroke-width=".8">
+      <circle cx="150" cy="150" r="130"/><circle cx="150" cy="150" r="90"/><circle cx="150" cy="150" r="50"/>
+      <line x1="20" y1="150" x2="280" y2="150"/><line x1="150" y1="20" x2="150" y2="280"/>
+      <line x1="62" y1="62" x2="238" y2="238"/><line x1="238" y1="62" x2="62" y2="238"/>
+    </g>
+  </svg>
+  <div class="hero-glow"></div>
+  <div class="hero-lines" id="heroLines"></div>
+  <div class="hero-content">
+    <div class="hero-chip"><div class="chip-dot"></div><span id="heroFest">🌸 New Season 2025</span></div>
+    <div class="hero-eye" id="heroEye">DISCOVER YOUR STYLE</div>
+    <h1 class="hero-h1" id="heroH1">Wear Your<br><em>Heritage</em> Boldly</h1>
+    <p class="hero-sub" id="heroSub">From timeless ethnic kurtas to modern western cuts — fashion that bridges 5000 years of Indian craft with global edge.</p>
+    <div class="hero-btns">
+      <button class="btn-shine" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Shop Collection →</button>
+      <button class="btn-outline-w" onclick="openM('tryon')">✨ AI Try-On</button>
+    </div>
+  </div>
+  <!-- Floating offer ring -->
+  <div class="hero-orbit" onclick="openM('spin')">
+    <div class="orbit-outer">
+      <div class="orbit-pct" id="oPct">30%</div>
+      <div class="orbit-txt" id="oTxt">OFF</div>
+      <div class="orbit-code" id="oCode">SPIN30</div>
+    </div>
+    <div class="orbit-caption" id="oCaption">Spin to Win</div>
+  </div>
+  <!-- Floating badges -->
+  <div class="float-badge">⭐ 4.9 · 50K+ Reviews</div>
+  <div class="float-badge">🏆 India's #1 AI Fashion</div>
+  <div class="float-badge">✨ Free Try-On</div>
+  <!-- Time indicator -->
+  <div class="hero-time">
+    <div class="tlabel" id="tLabel">Morning</div>
+    <div class="tline"><div class="tfill" id="tFill"></div></div>
+  </div>
+</section>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="sec products-sec rev" id="products">
+  <div class="ph">
+    <div><div class="sec-eye">Trending Now</div><h2 class="sec-title">Our <em>Picks</em></h2></div>
+    <a href="#" class="view-all-btn">View All →</a>
+  </div>
+  <div class="filters" id="filters">
+    <button class="fc on" onclick="filtP('all',this)"><span>All</span></button>
+    <button class="fc" onclick="filtP('men',this)"><span>Men</span></button>
+    <button class="fc" onclick="filtP('women',this)"><span>Women</span></button>
+    <button class="fc" onclick="filtP('ethnic',this)"><span>Ethnic</span></button>
+    <button class="fc" onclick="filtP('western',this)"><span>Western</span></button>
+    <button class="fc" onclick="filtP('festive',this)"><span>Festive</span></button>
+    <button class="fc" onclick="filtP('summer',this)"><span>Summer</span></button>
+  </div>
+  <div class="pgrid" id="pgrid"></div>
+</section>
+
+<!-- ═══ FESTIVE BANNER ═══ -->
+<div class="fest-sec rev">
+  <div class="fest-card">
+    <div class="fest-glow"></div>
+    <div class="fest-left">
+      <div class="fest-chip">🎊 Festive Season 2025</div>
+      <h2 class="fest-h2">Celebrate in <em>Royal Style</em></h2>
+      <p class="fest-p">Exclusive wedding & festive collection — where 5000 years of Indian craft meets modern silhouettes.</p>
+      <button class="btn-shine" onclick="openM('spin')">🎡 Spin to Win an Offer</button>
+    </div>
+    <div class="fest-right">
+      <div class="lanterns"><span class="lantern">🪔</span><span class="lantern">🏮</span><span class="lantern">🪔</span></div>
+      <p style="color:rgba(255,255,255,.5);font-size:10px;margin-bottom:12px;letter-spacing:1.5px;text-transform:uppercase">Sale Ends In</p>
+      <div class="cdown">
+        <div class="cd-box"><div class="cd-n" id="cdh">06</div><div class="cd-l">Hrs</div></div>
+        <div class="cd-box"><div class="cd-n" id="cdm">42</div><div class="cd-l">Min</div></div>
+        <div class="cd-box"><div class="cd-n" id="cds">18</div><div class="cd-l">Sec</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TRUST BAR ═══ -->
+<div class="trust rev">
+  <div class="ti"><span class="ti-ic">🚚</span>Free Shipping ₹999+</div>
+  <div class="tdiv"></div>
+  <div class="ti"><span class="ti-ic">↩️</span>Easy 30-Day Returns</div>
+  <div class="tdiv"></div>
+  <div class="ti"><span class="ti-ic">🔒</span>Secure Payments</div>
+  <div class="tdiv"></div>
+  <div class="ti"><span class="ti-ic">✨</span>AI Try-On Studio</div>
+  <div class="tdiv"></div>
+  <div class="ti"><span class="ti-ic">🎡</span>Spin & Win Daily</div>
+</div>
+
+<!-- ═══ WEATHER ═══ -->
+<section class="weather-sec rev">
+  <div style="text-align:center;margin-bottom:48px">
+    <div class="sec-eye" style="justify-content:center">Smart Wardrobe</div>
+    <h2 class="sec-title" style="text-align:center">Dress for <em>Today</em></h2>
+    <p class="sec-sub" style="text-align:center;margin:12px auto">AI reads your local weather and picks the perfect outfit.</p>
+  </div>
+  <div class="wgrid">
+    <div>
+      <button onclick="nextW()" style="background:var(--glass);border:1.5px solid var(--border);color:var(--p1);padding:8px 16px;border-radius:10px;font-size:11px;font-weight:700;cursor:none;margin-bottom:14px;font-family:'Outfit',sans-serif;transition:all .25s" onmouseover="this.style.background='var(--s2)'" onmouseout="this.style.background='var(--glass)'">🔄 Update Location</button>
+      <div class="wcard">
+        <div class="w-ic" id="wic">☀️</div>
+        <div class="w-city" id="wcity">Pune, Maharashtra</div>
+        <div class="w-temp" id="wtemp">34<small>°C</small></div>
+        <div class="w-desc" id="wdesc">Hot & Sunny</div>
+        <div class="w-dets">
+          <div class="w-det"><div class="w-dl">Humidity</div><div class="w-dv" id="wh">62%</div></div>
+          <div class="w-det"><div class="w-dl">Wind</div><div class="w-dv" id="ww">12 km/h</div></div>
+          <div class="w-det"><div class="w-dl">UV Index</div><div class="w-dv" id="wu">High</div></div>
+          <div class="w-det"><div class="w-dl">Wear</div><div class="w-dv" id="wc">Light</div></div>
+        </div>
+        <div class="ai-adv"><div class="ai-adv-icon">🤖 AI Stylist</div><p id="wadv">Hot day! Choose breathable cotton or linen in light colors. Perfect for our Summer Edit!</p></div>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--text);margin-bottom:4px">Perfect for Today</h3>
+      <p style="font-size:12px;color:var(--text2);margin-bottom:20px">AI-curated picks for current weather</p>
+      <div class="sugg-grid">
+        <div class="sc" onclick="addCart('👕','Cotton Kurta','₹1,299')"><div class="sc-em">👕</div><div class="sc-nm">Cotton Kurta</div><div class="sc-rs">Breathable cotton for hot days</div><div class="sc-pr">₹1,299</div></div>
+        <div class="sc" onclick="addCart('👔','Linen Shirt','₹999')"><div class="sc-em">👔</div><div class="sc-nm">Linen Shirt</div><div class="sc-rs">Perfect air circulation fabric</div><div class="sc-pr">₹999</div></div>
+        <div class="sc" onclick="addCart('🩱','Coord Set','₹1,499')"><div class="sc-em">🩱</div><div class="sc-nm">Rayon Coord</div><div class="sc-rs">Stylish & super airy</div><div class="sc-pr">₹1,499</div></div>
+        <div class="sc" onclick="addCart('🧣','Dupatta','₹599')"><div class="sc-em">🧣</div><div class="sc-nm">Chiffon Dupatta</div><div class="sc-rs">Light sun protection layer</div><div class="sc-pr">₹599</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="ftgrid">
+    <div>
+      <span class="fb-logo">VASTRA<em style="font-style:italic;font-family:'Cormorant Garamond',serif">.</em></span>
+      <p class="fb-desc">India's most advanced AI fashion destination — where 5000 years of heritage craftsmanship meets tomorrow's technology.</p>
+      <div class="socials"><div class="soc">📘</div><div class="soc">📸</div><div class="soc">▶️</div><div class="soc">🐦</div></div>
+    </div>
+    <div><div class="fch">Shop</div><a class="fla" href="#">New Arrivals</a><a class="fla" href="#">Men</a><a class="fla" href="#">Women</a><a class="fla" href="#">Ethnic</a><a class="fla" href="#">Festive</a></div>
+    <div><div class="fch">AI Features</div><a class="fla" href="#" onclick="openM('tryon')">AI Try-On</a><a class="fla" href="#" onclick="openM('spin')">Spin & Win</a><a class="fla" href="#">Weather Fashion</a><a class="fla" href="#">Size Finder</a></div>
+    <div><div class="fch">Support</div><a class="fla" href="#">Track Order</a><a class="fla" href="#">Returns</a><a class="fla" href="#">Contact</a><a class="fla" href="#">FAQ</a></div>
+  </div>
+  <div class="fbot"><p>© 2025 VASTRA — The Soul of Indian Fashion. Made with 💜 in India.</p><div class="pbs"><div class="pb">Visa</div><div class="pb">Mastercard</div><div class="pb">UPI</div><div class="pb">COD</div></div></div>
+</footer>
+
+<!-- ═══ MODALS ═══ -->
+<!-- AI TRY-ON -->
+<div class="modal-ov" id="tryonMov" onclick="closeMOv(event,'tryonMov')">
+  <div class="mbox">
+    <button class="mclose" onclick="closeM('tryonMov')">×</button>
+    <div class="tryon-header">✨ AI Try-On Studio</div>
+    <div class="tryon-sub">See any outfit on you — no fitting room needed!</div>
+    <div class="ttabs">
+      <button class="ttab on" onclick="tTab('upload',this)"><span>📸 Upload Photo</span></button>
+      <button class="ttab" onclick="tTab('model',this)"><span>🧍 Use Model</span></button>
+    </div>
+    <div id="ttUp">
+      <div class="uzone" id="uzone" onclick="simUp()">
+        <div class="uzone-icon">📁</div>
+        <div class="uzone-txt">Click to upload or <strong>drag & drop</strong></div>
+        <div class="uzone-sub">Full-body photo works best · JPG, PNG up to 10MB</div>
+      </div>
+    </div>
+    <div id="ttMdl" style="display:none">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+        <div onclick="selMdl(this)" style="border:1.5px solid var(--border);border-radius:12px;padding:12px;text-align:center;cursor:none;transition:all .3s;background:var(--glass)"><div style="font-size:40px">🧍‍♀️</div><div style="font-size:11px;color:var(--text2);margin-top:6px">Female A</div></div>
+        <div onclick="selMdl(this)" style="border:1.5px solid var(--border);border-radius:12px;padding:12px;text-align:center;cursor:none;transition:all .3s;background:var(--glass)"><div style="font-size:40px">🧍</div><div style="font-size:11px;color:var(--text2);margin-top:6px">Male A</div></div>
+        <div onclick="selMdl(this)" style="border:1.5px solid var(--border);border-radius:12px;padding:12px;text-align:center;cursor:none;transition:all .3s;background:var(--glass)"><div style="font-size:40px">🧍‍♂️</div><div style="font-size:11px;color:var(--text2);margin-top:6px">Male B</div></div>
+      </div>
+    </div>
+    <div class="outfit-label">Select Outfit Style</div>
+    <div class="ochips" id="ochips">
+      <div class="ochip on" onclick="selChip(this)">Kurta</div>
+      <div class="ochip" onclick="selChip(this)">Sherwani</div>
+      <div class="ochip" onclick="selChip(this)">Saree</div>
+      <div class="ochip" onclick="selChip(this)">Lehenga</div>
+      <div class="ochip" onclick="selChip(this)">Anarkali</div>
+      <div class="ochip" onclick="selChip(this)">Western</div>
+      <div class="ochip" onclick="selChip(this)">Casual</div>
+    </div>
+    <div class="try-result" id="tryRes">
+      <div class="try-hd"><div class="try-dot"></div><div class="try-lbl">AI Result Ready</div></div>
+      <div class="try-body" id="tryBody"></div>
+    </div>
+    <button class="tryon-btn" onclick="runTryOn()">✨ Generate Try-On</button>
+  </div>
+</div>
+<!-- LOGIN -->
+<div class="modal-ov" id="loginMov" onclick="closeMOv(event,'loginMov')">
+  <div class="mbox">
+    <button class="mclose" onclick="closeM('loginMov')">×</button>
+    <div class="mlogo"><div class="mlogo-ico">💜</div><div class="mlogo-ttl">Welcome to VASTRA</div></div>
+    <div class="mtabs">
+      <button class="mtab on" id="lTab" onclick="mTab('l')"><span>Login</span></button>
+      <button class="mtab" id="rTab" onclick="mTab('r')"><span>Register</span></button>
+    </div>
+    <div id="lForm">
+      <div class="fg"><label>Email or Phone</label><input type="text" placeholder="you@email.com"></div>
+      <div class="fg"><label>Password</label><input type="password" placeholder="••••••••"></div>
+      <button class="mbtn" onclick="doLogin()">Login to VASTRA →</button>
+      <div class="mor">OR</div>
+      <button class="gbtn" onclick="doLogin()">🌐 Continue with Google</button>
+      <div class="guest-hint">Shopping as guest? <a onclick="closeM('loginMov')">Continue without login →</a></div>
+    </div>
+    <div id="rForm" style="display:none">
+      <div class="fg"><label>Full Name</label><input type="text" placeholder="Your Name"></div>
+      <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+      <div class="fg"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+      <div class="fg"><label>Password</label><input type="password" placeholder="Create password"></div>
+      <button class="mbtn" onclick="doReg()">Create Account →</button>
+      <div class="mor">OR</div>
+      <button class="gbtn" onclick="doReg()">🌐 Register with Google</button>
+    </div>
+  </div>
+</div>
+<!-- SPIN WHEEL -->
+<div class="modal-ov" id="spinMov" onclick="closeMOv(event,'spinMov')">
+  <div class="mbox" style="max-width:380px">
+    <button class="mclose" onclick="closeM('spinMov')">×</button>
+    <div class="spin-hd">
+      <div class="spin-ttl">🎡 Spin & Win!</div>
+      <div class="spin-sub-txt">Try your luck — no registration needed!</div>
+    </div>
+    <div class="wheel-wrap">
+      <div class="wheel-ptr">▼</div>
+      <canvas id="wc" width="260" height="260"></canvas>
+    </div>
+    <button class="spin-action-btn" id="spinBtn" onclick="doSpin()">🎡 Try My Luck!</button>
+    <div class="sresult" id="sres">
+      <div class="sr-ttl" id="srTtl"></div>
+      <div class="sr-sub" id="srSub"></div>
+      <div class="sr-code" id="srCode" onclick="copyC()" style="display:none"></div>
+      <p style="font-size:10px;color:var(--text3);margin-top:10px">* Login required to apply coupon at checkout</p>
+    </div>
+  </div>
+</div>
+<!-- FESTIVAL PANEL -->
+<div class="fest-panel" id="festPanel">
+  <div class="fp-hd"><h3>🪔 Festival Themes</h3><button class="fp-x" onclick="closeFest()">×</button></div>
+  <div class="fp-body" id="fpBody"></div>
+  <div class="fp-foot"><button class="fp-close-btn" onclick="closeFest()">✓ Apply & Close</button></div>
+</div>
+<!-- CART -->
+<div class="cart-bd" id="cartBd" onclick="toggleCart()"></div>
+<div class="cart-dr" id="cartDr">
+  <div class="cart-hd"><div class="cart-ttl">Your Bag 🛍️</div><button class="cart-x" onclick="toggleCart()">×</button></div>
+  <div class="cart-items" id="cartItems">
+    <div class="ci"><div class="ci-img">👘</div><div style="flex:1"><div class="ci-nm">Classic Kurta Set</div><div class="ci-sb">Size: M · Lavender</div><div class="ci-qty"><button class="qb" onclick="qty(this,-1)">−</button><span class="qn">1</span><button class="qb" onclick="qty(this,1)">+</button><button class="ci-del" onclick="remC(this)">🗑</button></div></div><div class="ci-pr">₹1,299</div></div>
+    <div class="ci"><div class="ci-img">🥻</div><div style="flex:1"><div class="ci-nm">Banarasi Saree</div><div class="ci-sb">Size: Free · Gold</div><div class="ci-qty"><button class="qb" onclick="qty(this,-1)">−</button><span class="qn">1</span><button class="qb" onclick="qty(this,1)">+</button><button class="ci-del" onclick="remC(this)">🗑</button></div></div><div class="ci-pr">₹5,499</div></div>
+  </div>
+  <div class="cart-ft">
+    <p class="coup-note">* Login required to apply coupon & for discounts</p>
+    <div class="coup-row"><input class="coup-inp" id="cInp" placeholder="Enter coupon code"><button class="coup-btn" onclick="applyCoup()">Apply</button></div>
+    <div class="coup-msg" id="cMsg"></div>
+    <div class="cart-tot"><span>Subtotal</span><strong>₹6,798</strong></div>
+    <button class="checkout-btn" onclick="doChk()">Proceed to Checkout →</button>
+  </div>
+</div>
+<!-- VOICE -->
+<button class="vfab" id="vfab" onclick="toggleVoice()" title="Voice">🎙️</button>
+<div class="vpanel" id="vpanel">
+  <div class="vp-title">🎙️ Voice Assistant</div>
+  <div class="vp-txt" id="vtxt">Say a command or tap below</div>
+  <div class="vp-cmds">
+    <div class="vcmd" onclick="vcmd('shop')">Shop</div>
+    <div class="vcmd" onclick="vcmd('cart')">Cart</div>
+    <div class="vcmd" onclick="vcmd('spin')">Spin</div>
+    <div class="vcmd" onclick="vcmd('tryon')">Try-On</div>
+    <div class="vcmd" onclick="vcmd('dark')">Dark</div>
+  </div>
+</div>
+<!-- CHAT -->
+<button class="cfab" id="cfab" onclick="toggleChat()" style="position:fixed">💬<div class="chat-notif"></div></button>
+<div class="cpanel" id="cpanel">
+  <div class="chd"><div class="ch-av">👗</div><div><div class="ch-nm">VASTRA Stylist</div><div class="ch-st"><div class="ondot"></div> Online</div></div><button class="ch-x" onclick="toggleChat()">×</button></div>
+  <div class="cmsgs" id="cmsgs">
+    <div class="cm b"><div class="cb">Namaste! 💜 I'm your VASTRA AI stylist. Ask about outfits, sizes, weather fashion, or current offers!</div><div class="ct">Now</div><div class="qrs"><div class="qr" onclick="sendQ(\"Today's outfit?\")">Today's look</div><div class="qr" onclick="sendQ('Wedding ideas')">Wedding</div><div class="qr" onclick="sendQ('Current offers')">Offers</div><div class="qr" onclick="sendQ('Size help')">Size</div></div></div>
+  </div>
+  <div class="cinp-w"><input class="cinp" id="cinp" placeholder="Ask about fashion..." onkeypress="if(event.key==='Enter')sendChat()"><button class="csend" onclick="sendChat()">➤</button></div>
+</div>
+<div id="toast"></div>
+
+<script>
+/* ═══════════════════════════════════════════════════════
+   PARTICLE SYSTEM
+═══════════════════════════════════════════════════════ */
+const pc=document.getElementById('particleCanvas');
+const ctx2=pc.getContext('2d');
+let particles=[];
+function resizeCanvas(){pc.width=window.innerWidth;pc.height=window.innerHeight}
+resizeCanvas();window.addEventListener('resize',resizeCanvas);
+function getPC(){return getComputedStyle(document.documentElement).getPropertyValue('--particle').trim()||'#9B7EF5'}
+class Particle{
+  constructor(){this.reset()}
+  reset(){this.x=Math.random()*pc.width;this.y=Math.random()*pc.height;this.size=Math.random()*3+.5;this.speedX=(Math.random()-.5)*.6;this.speedY=(Math.random()-.5)*.6;this.opacity=Math.random()*.6+.1;this.life=Math.random()*200+100;this.age=0}
+  update(){this.x+=this.speedX;this.y+=this.speedY;this.age++;if(this.age>this.life||this.x<0||this.x>pc.width||this.y<0||this.y>pc.height)this.reset()}
+  draw(){ctx2.save();ctx2.globalAlpha=this.opacity*(1-this.age/this.life);ctx2.beginPath();ctx2.arc(this.x,this.y,this.size,0,Math.PI*2);ctx2.fillStyle=getPC();ctx2.fill();ctx2.restore()}
+}
+for(let i=0;i<80;i++)particles.push(new Particle());
+function animParticles(){ctx2.clearRect(0,0,pc.width,pc.height);particles.forEach(p=>{p.update();p.draw()});requestAnimationFrame(animParticles)}
+animParticles();
+
+/* ═══════════════════════════════════════════════════════
+   CURSOR SYSTEM
+═══════════════════════════════════════════════════════ */
+const dot=document.getElementById('curDot'),ring=document.getElementById('curRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  dot.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`;
+});
+function animCursor(){
+  rx+=(mx-rx)*.12;ry+=(my-ry)*.12;
+  ring.style.transform=`translate(${rx}px,${ry}px) translate(-50%,-50%)`;
+  requestAnimationFrame(animCursor);
+}
+animCursor();
+document.querySelectorAll('a,button,.pc,.sc,.di,.sw,.qr,.vcmd,.ochip,.fc,.ci').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{ring.style.width='52px';ring.style.height='52px';ring.style.borderColor='var(--acc)';dot.style.background='var(--acc)'});
+  el.addEventListener('mouseleave',()=>{ring.style.width='36px';ring.style.height='36px';ring.style.borderColor='var(--p1)';dot.style.background='var(--p1)'});
+});
+
+/* ═══════════════════════════════════════════════════════
+   HERO ANIMATED LINES
+═══════════════════════════════════════════════════════ */
+const hl=document.getElementById('heroLines');
+for(let i=0;i<20;i++){
+  const l=document.createElement('div');
+  l.className='hero-line';
+  const left=Math.random()*100;
+  const h=80+Math.random()*200;
+  const dur=8+Math.random()*14;
+  const delay=Math.random()*12;
+  l.style.cssText=`left:${left}%;height:${h}px;animation-duration:${dur}s;animation-delay:-${delay}s`;
+  hl.appendChild(l);
+}
+
+/* ═══════════════════════════════════════════════════════
+   NAV SCROLL EFFECT
+═══════════════════════════════════════════════════════ */
+window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>20)});
+
+/* ═══════════════════════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════════════════════ */
+const ro=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rev,.rev-left,.rev-right').forEach(el=>ro.observe(el));
+
+/* ═══════════════════════════════════════════════════════
+   THEME SYSTEM
+═══════════════════════════════════════════════════════ */
+function applyTheme(t,el){
+  document.documentElement.setAttribute('data-theme',t);
+  document.querySelectorAll('.sw').forEach(s=>s.classList.remove('on'));
+  if(el)el.classList.add('on');
+  drawWheel();
+  toast('🎨 Theme applied!');
+}
+
+/* ═══════════════════════════════════════════════════════
+   DARK MODE
+═══════════════════════════════════════════════════════ */
+let dark=false;
+function toggleDark(){
+  dark=!dark;
+  document.body.style.filter=dark?'brightness(.88) saturate(.9)':'';
+  document.getElementById('dkBtn').innerHTML=dark?'☀️ <span>Light</span>':'🌙 <span>Dark</span>';
+  toast(dark?'🌙 Dark mode on':'☀️ Light mode on');
+}
+
+/* ═══════════════════════════════════════════════════════
+   TIME-BASED HERO — changes every minute
+═══════════════════════════════════════════════════════ */
+const timeSlots=[
+  {r:[5,9],name:'Morning',fest:'🌅 Morning Fresh',eye:'START YOUR DAY IN STYLE',h1:'Rise &<br><em>Radiate Beauty</em>',sub:'Light linens, pastels, and breathable cotton — crafted for a fresh morning look.',pct:'20%',code:'MORN20',fill:18},
+  {r:[9,12],name:'Late Morning',fest:'💼 Office Ready',eye:'ELEVATE YOUR WORKDAY',h1:'Dress Sharp,<br><em>Work Smart</em>',sub:'Office-ready kurtas and formal western wear — make an impression that lasts all day.',pct:'15%',code:'WORK15',fill:40},
+  {r:[12,15],name:'Afternoon',fest:'🌞 Midday Style',eye:'LUNCH HOUR FASHION DROP',h1:'Midday<br><em>Style Drop</em>',sub:'Comfy coord sets and casual fits — stay effortlessly cool through the afternoon.',pct:'25%',code:'NOON25',fill:56},
+  {r:[15,18],name:'Evening',fest:'🌇 Golden Hour',eye:'EVENING GLAM AWAITS',h1:'Golden Hour,<br><em>Golden You</em>',sub:'Evening ethnic wear, anarkalis, and fusion pieces — glow from dusk till dawn.',pct:'30%',code:'EVEN30',fill:72},
+  {r:[18,21],name:'Dusk',fest:'🌆 Night Festive',eye:'THE NIGHT IS YOURS',h1:'Shine Through<br><em>The Night</em>',sub:'Party-ready lehengas, sherwanis, and western formals — be the star of every room.',pct:'35%',code:'NITE35',fill:86},
+  {r:[21,25],name:'Night',fest:'🌙 Midnight Drop',eye:'EXCLUSIVE NIGHT DEALS',h1:'Midnight<br><em>Fashion Hunt</em>',sub:'Exclusive late-night deals on premium ethnic and western wear — shop before sunrise!',pct:'40%',code:'LATE40',fill:97},
+  {r:[0,5],name:'Late Night',fest:'🦉 Night Owl',eye:'YOU UP? SO ARE OUR DEALS',h1:'Night Owl<br><em>Style Finds</em>',sub:'You\'re up late — so are our best prices! Premium picks at unbeatable midnight rates.',pct:'40%',code:'OWL40',fill:99},
+];
+function getSlot(){const h=new Date().getHours();return timeSlots.find(s=>{const[a,b]=s.r;return h>=a&&h<b})||timeSlots[0]}
+function updateHero(){
+  const s=getSlot();
+  document.getElementById('heroFest').textContent=s.fest;
+  document.getElementById('heroEye').textContent=s.eye;
+  document.getElementById('heroH1').innerHTML=s.h1;
+  document.getElementById('heroSub').textContent=s.sub;
+  document.getElementById('oPct').textContent=s.pct;
+  document.getElementById('oCode').textContent=s.code;
+  document.getElementById('oCaption').textContent=s.name+' Offer';
+  document.getElementById('tLabel').textContent=s.name;
+  document.getElementById('tFill').style.width=s.fill+'%';
+}
+updateHero();setInterval(updateHero,60000);
+
+/* ═══════════════════════════════════════════════════════
+   FESTIVAL PANEL
+═══════════════════════════════════════════════════════ */
+const festivals=[
+  {em:'🪔',nm:'Diwali',dt:'Nov 2025',t:'redbrown',c:['#A0522D','#DBA98A','#4A2E18'],desc:'Warm earth tones, golden zari, jewel colors. Classic Banarasi & kanjeevaram silks.'},
+  {em:'🎆',nm:'Navratri',dt:'Oct 2025',t:'rose',c:['#C2607A','#F5C0CF','#7A2845'],desc:'Nine vibrant colors — chaniya choli, garba outfits, mirror work blouses.'},
+  {em:'🌸',nm:'Holi',dt:'Mar 2026',t:'rose',c:['#E87090','#F09AB0','#A04060'],desc:'White kurtas & chikankari — embrace the festival of colors.'},
+  {em:'💚',nm:'Eid',dt:'Apr 2025',t:'sage',c:['#5F7A60','#8CBF8E','#2A3D2C'],desc:'Elegant sherwanis, anarkalis, pastel salwar suits in green & gold.'},
+  {em:'💙',nm:'Onam',dt:'Sep 2025',t:'midnight',c:['#4A6FA5','#9AB8E0','#1A3060'],desc:'Traditional Kerala kasavu sarees, off-white with gold borders.'},
+  {em:'🌼',nm:'Pongal',dt:'Jan 2026',t:'beige',c:['#B59A7A','#E8D9C4','#6A5440'],desc:'Kanjivaram silks, temple jewelry, warm harvest tones.'},
+  {em:'💜',nm:'Ganesh Chaturthi',dt:'Sep 2025',t:'lavender',c:['#7C5CBF','#C9B8FF','#3B2460'],desc:'Puneri sarees, cotton kurtas, ethnic jewelry for Ganpati.'},
+  {em:'🌹',nm:'Christmas',dt:'Dec 2025',t:'rose',c:['#C2607A','#F5C0CF','#7A2845'],desc:'Indo-western fusion in red & gold — velvet jackets, embroidered dresses.'},
+];
+function buildFest(){
+  document.getElementById('fpBody').innerHTML=festivals.map(f=>`
+    <div class="fc-item" onclick="applyTheme('${f.t}',null);toast('🎉 ${f.nm} theme applied!')">
+      <div class="fc-row"><div class="fc-em">${f.em}</div><div><div class="fc-name">${f.nm}</div><div class="fc-date">${f.dt}</div></div></div>
+      <div class="fc-desc">${f.desc}</div>
+      <div class="fc-swatches">${f.c.map(c=>`<div class="fc-sw" style="background:${c}"></div>`).join('')}</div>
+    </div>
+  `).join('');
+}
+buildFest();
+function openFest(){document.getElementById('festPanel').classList.add('open')}
+function closeFest(){document.getElementById('festPanel').classList.remove('open')}
+
+/* ═══════════════════════════════════════════════════════
+   PRODUCTS
+═══════════════════════════════════════════════════════ */
+const prods=[
+  {em:'👘',nm:'Classic Kurta Set',sub:'Premium Cotton',cat:'ethnic men',bdg:'SALE',bc:'var(--p1)',pr:'₹1,299',old:'₹1,999',st:'★★★★★',rt:'4.9',c:['#9B7EF5','#F9A8D4','#C9A84C']},
+  {em:'🧥',nm:'Denim Street Jacket',sub:'Washed Denim',cat:'western men',bdg:'HOT',bc:'#F43F5E',pr:'₹1,999',old:'₹2,499',st:'★★★★☆',rt:'4.6',c:['#1D4ED8','#1A1A1A','#7C5CBF']},
+  {em:'👗',nm:'Indo-Western Dress',sub:'Georgette Blend',cat:'women western',bdg:'NEW',bc:'#0EA5E9',pr:'₹2,199',old:'₹3,499',st:'★★★★★',rt:'4.8',c:['#EC4899','#7C5CBF','#F59E0B']},
+  {em:'👔',nm:'Organic Linen Shirt',sub:'100% Organic Linen',cat:'men summer',bdg:'ECO',bc:'#059669',pr:'₹999',old:'₹1,799',st:'★★★★☆',rt:'4.5',c:['#059669','#F5F0FF','#C9A84C']},
+  {em:'🥻',nm:'Banarasi Silk Saree',sub:'Pure Banarasi Silk',cat:'ethnic women festive',bdg:'FESTIVE',bc:'var(--gold)',pr:'₹5,499',old:'₹8,999',st:'★★★★★',rt:'5.0',c:['#C9A84C','#8B1A1A','#7C5CBF']},
+  {em:'🎩',nm:'Royal Sherwani Set',sub:'Velvet + Zari Work',cat:'ethnic men festive',bdg:'WEDDING',bc:'#5A3D8A',pr:'₹7,799',old:'₹12,999',st:'★★★★★',rt:'4.9',c:['#5A3D8A','#C9A84C','#1A0A2E']},
+  {em:'🩱',nm:'Floral Coord Set',sub:'Rayon Summer Fabric',cat:'women western summer',bdg:'NEW',bc:'#0EA5E9',pr:'₹1,499',old:'₹2,299',st:'★★★★☆',rt:'4.7',c:['#0EA5E9','#D946EF','#F59E0B']},
+  {em:'👒',nm:'Chanderi Anarkali',sub:'Chanderi + Thread Work',cat:'women ethnic',bdg:'POPULAR',bc:'#F43F5E',pr:'₹1,999',old:'₹3,199',st:'★★★★★',rt:'4.8',c:['#DB2777','#7C5CBF','#F5F0FF']},
+];
+function renderProds(cat='all'){
+  const g=document.getElementById('pgrid');
+  const filtered=prods.filter(p=>cat==='all'||p.cat.includes(cat));
+  g.innerHTML=filtered.map(p=>`
+    <div class="pc" data-c="${p.cat}">
+      <div class="pc-img" style="background:var(--bg2)">
+        <div class="pc-img-inner" style="font-size:72px">${p.em}</div>
+        <div class="pc-shimmer"></div>
+        <div class="pc-overlay"></div>
+        <div class="pc-badge" style="background:${p.bc};color:#fff">${p.bdg}</div>
+        <button class="pc-wish" onclick="wish(this)">🤍</button>
+        <button class="pc-try" onclick="openM('tryon')">✨ Try On</button>
+      </div>
+      <div class="pc-info">
+        <div class="pc-clrs">${p.c.map((c,i)=>`<div class="clr${i===0?' on':''}" style="background:${c}" onclick="this.parentElement.querySelectorAll('.clr').forEach(d=>d.classList.remove('on'));this.classList.add('on')"></div>`).join('')}</div>
+        <div class="pc-name">${p.nm}</div>
+        <div class="pc-sub">${p.sub}</div>
+        <div class="pc-stars">${p.st}<span class="pc-rating">(${p.rt})</span></div>
+        <div class="pc-bot">
+          <div class="pc-price"><span class="pc-old">${p.old}</span>${p.pr}</div>
+          <button class="pc-add" onclick="addCart('${p.em}','${p.nm}','${p.pr}')">+</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+renderProds();
+function filtP(c,btn){document.querySelectorAll('.fc').forEach(b=>b.classList.remove('on'));btn.classList.add('on');renderProds(c)}
+function wish(btn){btn.classList.toggle('on');btn.textContent=btn.classList.contains('on')?'❤️':'🤍';toast(btn.classList.contains('on')?'❤️ Added to Wishlist':'Removed')}
+
+/* ═══════════════════════════════════════════════════════
+   CART
+═══════════════════════════════════════════════════════ */
+let cartOpen=false,cCnt=2,loggedIn=false;
+function toggleCart(){cartOpen=!cartOpen;document.getElementById('cartDr').classList.toggle('open',cartOpen);document.getElementById('cartBd').classList.toggle('open',cartOpen)}
+function addCart(em,nm,pr){
+  cCnt++;document.getElementById('cartBdg').textContent=cCnt;
+  const ci=document.getElementById('cartItems');
+  const div=document.createElement('div');div.className='ci';
+  div.innerHTML=`<div class="ci-img" style="background:var(--bg2)">${em}</div><div style="flex:1"><div class="ci-nm">${nm}</div><div class="ci-sb">Size: M</div><div class="ci-qty"><button class="qb" onclick="qty(this,-1)">−</button><span class="qn">1</span><button class="qb" onclick="qty(this,1)">+</button><button class="ci-del" onclick="remC(this)">🗑</button></div></div><div class="ci-pr">${pr}</div>`;
+  ci.appendChild(div);toast(`🛒 ${nm} added!`);
+}
+function qty(btn,d){const n=btn.parentElement.querySelector('.qn');let v=parseInt(n.textContent)+d;if(v<1)v=1;n.textContent=v}
+function remC(btn){const ci=btn.closest('.ci');ci.style.opacity='0';ci.style.transform='translateX(20px)';ci.style.transition='.3s';setTimeout(()=>{ci.remove();cCnt=Math.max(0,cCnt-1);document.getElementById('cartBdg').textContent=cCnt},300);toast('Removed')}
+function applyCoup(){
+  if(!loggedIn){toast('⚠️ Please login to apply coupons');openM('login');return}
+  const v=document.getElementById('cInp').value.toUpperCase().trim();
+  const codes={SPIN30:'✓ 30% OFF applied!',FEST50:'✓ 50% OFF applied!',MORN20:'✓ 20% Morning deal!',NOON25:'✓ 25% OFF applied!',EVEN30:'✓ 30% Evening deal!',NITE35:'✓ 35% Night deal!',LATE40:'✓ 40% Late deal!',OWL40:'✓ 40% Night Owl!',ECO20:'✓ 20% Eco deal!'};
+  const msg=document.getElementById('cMsg');
+  if(codes[v]){msg.style.color='var(--p1)';msg.textContent=codes[v];toast('🎉 Coupon applied!')}
+  else{msg.style.color='#F43F5E';msg.textContent='✗ Invalid or expired coupon code'}
+}
+function doChk(){if(!loggedIn){openM('login');toast('Please login to checkout')}else toast('🎉 Proceeding to payment!')}
+
+/* ═══════════════════════════════════════════════════════
+   MODALS
+═══════════════════════════════════════════════════════ */
+function openM(id){
+  const map={login:'loginMov',tryon:'tryonMov',spin:'spinMov'};
+  const el=document.getElementById(map[id]);
+  if(el){el.classList.add('open');if(id==='spin')drawWheel()}
+}
+function closeM(id){document.getElementById(id)?.classList.remove('open')}
+function closeMOv(e,id){if(e.target===document.getElementById(id))closeM(id)}
+/* Login */
+function mTab(t){
+  document.getElementById('lTab').classList.toggle('on',t==='l');
+  document.getElementById('rTab').classList.toggle('on',t==='r');
+  document.getElementById('lForm').style.display=t==='l'?'block':'none';
+  document.getElementById('rForm').style.display=t==='r'?'block':'none';
+}
+function doLogin(){loggedIn=true;closeM('loginMov');toast('✅ Welcome back! 💜')}
+function doReg(){loggedIn=true;closeM('loginMov');toast('🎉 Account created! Welcome to VASTRA!')}
+/* Try-On */
+let upDone=false,selChipV='Kurta';
+function tTab(t,btn){document.querySelectorAll('.ttab').forEach(b=>b.classList.remove('on'));btn.classList.add('on');document.getElementById('ttUp').style.display=t==='upload'?'block':'none';document.getElementById('ttMdl').style.display=t==='model'?'block':'none'}
+function simUp(){upDone=true;document.getElementById('uzone').innerHTML='<div class="uzone-icon">✅</div><div class="uzone-txt"><strong>Photo uploaded!</strong></div><div class="uzone-sub">Select outfit below to try on</div>'}
+function selMdl(el){document.querySelectorAll('#ttMdl>div>div').forEach(d=>d.style.borderColor='var(--border)');el.style.borderColor='var(--p1)';upDone=true}
+function selChip(el){document.querySelectorAll('.ochip').forEach(c=>c.classList.remove('on'));el.classList.add('on');selChipV=el.textContent}
+const tRes={Kurta:'✨ Perfect fit! The Kurta complements your frame beautifully. Length is ideal — try size M. Pair with palazzo pants for a complete look!',Sherwani:'👑 Royal! Sherwani drapes elegantly on your shoulders. Size L recommended. Style with churidar and mojaris for weddings.',Saree:'🥻 Elegant! The Banarasi drape suits your posture. Try a pre-stitched blouse. Suggested petticoat size: M.',Lehenga:'💃 Stunning! The flare creates a gorgeous silhouette. Sizes S-M. Pair with a matching dupatta.',Anarkali:'🌸 Beautiful! Falls perfectly. Very flattering silhouette for your body type.',Western:'😎 Sharp! Confident, modern vibe. Size M recommended. Works for both casual and formal.',Casual:'👕 Relaxed and stylish! Perfect for any occasion — office, outing, or casual day out.'};
+function runTryOn(){
+  if(!upDone){toast('Upload a photo or select a model first!');return}
+  const res=document.getElementById('tryRes'),body=document.getElementById('tryBody');
+  res.classList.add('show');body.textContent='🔄 AI analyzing fit and styling...';
+  setTimeout(()=>{body.textContent=tRes[selChipV]||'This outfit looks amazing on you!';toast('✨ Try-On complete!')},1800);
+}
+/* Drag drop */
+const uz=document.getElementById('uzone');
+if(uz){uz.addEventListener('dragover',e=>{e.preventDefault();uz.classList.add('drag')});uz.addEventListener('dragleave',()=>uz.classList.remove('drag'));uz.addEventListener('drop',e=>{e.preventDefault();uz.classList.remove('drag');simUp()})}
+
+/* ═══════════════════════════════════════════════════════
+   SPIN WHEEL — No login required
+═══════════════════════════════════════════════════════ */
+const segs=[
+  {l:'😢 Bad Luck',code:null},{l:'30% OFF',code:'SPIN30'},{l:'₹100 Off',code:'100OFF'},
+  {l:'😢 Bad Luck',code:null},{l:'Buy2 Get1',code:'BUY2GET1'},{l:'😢 Bad Luck',code:null},
+  {l:'25% OFF',code:'NOON25'},{l:'20% OFF',code:'ECO20'},
+];
+let wAng=0,spinning=false;
+function getThemeColors(){
+  const t=document.documentElement.getAttribute('data-theme');
+  const m={lavender:['#7C5CBF','#5A3D8A','#B39DFA','#3B2460','#C9B8FF','#9B7EF5','#EDE5FF','#4A2E75'],
+    redbrown:['#A0522D','#7A3B1E','#DBA98A','#5C2810','#E8C9A0','#CC7A4A','#F5E0CC','#3D1A08'],
+    beige:['#B59A7A','#8C7355','#E8D9C4','#6A5440','#F5EDE0','#C0A882','#D4C4AC','#4A3828'],
+    rose:['#C2607A','#A04060','#F5C0CF','#7A2845','#FDE8EE','#E080A0','#F0A0BC','#5A1835'],
+    sage:['#5F7A60','#3F5A40','#B8CEB9','#2A3D2C','#DFF0E0','#7AAA7C','#A0C4A2','#1A2C1C'],
+    midnight:['#4A6FA5','#2E4F80','#9AB8E0','#1A3060','#D0E4F8','#6090C0','#80A8D0','#0E2040']};
+  return m[t]||m.lavender;
+}
+function drawWheel(){
+  const canvas=document.getElementById('wc');if(!canvas)return;
+  const ctx=canvas.getContext('2d'),cx=130,cy=130,r=118;
+  const arc=2*Math.PI/segs.length;
+  const colors=getThemeColors();
+  ctx.clearRect(0,0,260,260);
+  segs.forEach((seg,i)=>{
+    const s=wAng+i*arc,e=s+arc;
+    ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,r,s,e);ctx.closePath();
+    ctx.fillStyle=colors[i%colors.length];ctx.fill();
+    ctx.strokeStyle='rgba(255,255,255,.15)';ctx.lineWidth=1.5;ctx.stroke();
+    ctx.save();ctx.translate(cx,cy);ctx.rotate(s+arc/2);
+    ctx.fillStyle='rgba(255,255,255,.92)';ctx.font='bold 10px Outfit,sans-serif';
+    ctx.textAlign='right';ctx.fillText(seg.l,r-7,4);ctx.restore();
+  });
+  // center
+  ctx.beginPath();ctx.arc(cx,cy,22,0,2*Math.PI);ctx.fillStyle='white';ctx.fill();
+  ctx.font='bold 18px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('🎡',cx,cy);
+}
+function doSpin(){
+  if(spinning)return;spinning=true;
+  const btn=document.getElementById('spinBtn');btn.disabled=true;
+  document.getElementById('sres').classList.remove('show');
+  const target=Math.floor(Math.random()*segs.length);
+  const arc=2*Math.PI/segs.length;
+  const extra=6+Math.random()*2;
+  const total=extra*2*Math.PI+(2*Math.PI-target*arc-wAng%(2*Math.PI));
+  const start=wAng,dur=4400,t0=performance.now();
+  function anim(now){
+    const t=Math.min((now-t0)/dur,1);
+    const ease=1-Math.pow(1-t,4);
+    wAng=start+total*ease;drawWheel();
+    if(t<1){requestAnimationFrame(anim)}
+    else{
+      spinning=false;btn.disabled=false;
+      const seg=segs[target];
+      const res=document.getElementById('sres');res.classList.add('show');
+      const sc=document.getElementById('srCode');
+      if(seg.code){document.getElementById('srTtl').textContent='🎉 '+seg.l+'!';document.getElementById('srSub').textContent='Your reward! Tap code to copy:';sc.style.display='inline-block';sc.textContent=seg.code;toast('🎉 You won: '+seg.l+'!')}
+      else{document.getElementById('srTtl').textContent='😢 Better luck next time!';document.getElementById('srSub').textContent='Spin again tomorrow for another chance!';sc.style.display='none';toast('Try again tomorrow! 🤞')}
+    }
+  }
+  requestAnimationFrame(anim);
+}
+function copyC(){const c=document.getElementById('srCode').textContent;navigator.clipboard.writeText(c).catch(()=>{});toast('📋 Copied: '+c)}
+
+/* ═══════════════════════════════════════════════════════
+   COUNTDOWN
+═══════════════════════════════════════════════════════ */
+let ct=6*3600+42*60+18;
+setInterval(()=>{if(ct<=0)return;ct--;const h=Math.floor(ct/3600),m=Math.floor((ct%3600)/60),s=ct%60;document.getElementById('cdh').textContent=String(h).padStart(2,'0');document.getElementById('cdm').textContent=String(m).padStart(2,'0');document.getElementById('cds').textContent=String(s).padStart(2,'0')},1000);
+
+/* ═══════════════════════════════════════════════════════
+   WEATHER
+═══════════════════════════════════════════════════════ */
+const wD=[
+  {city:'Pune, MH',t:34,ic:'☀️',desc:'Hot & Sunny',h:'62%',w:'12 km/h',u:'High',c:'Light',adv:'Hot! Choose breathable cotton or linen in light colors like cream, white, or pale pastels.'},
+  {city:'Mumbai, MH',t:29,ic:'⛅',desc:'Partly Cloudy',h:'78%',w:'18 km/h',u:'Moderate',c:'Cotton',adv:'Humid day! Go for moisture-wicking fabrics. Loose cotton or bamboo fabric works best.'},
+  {city:'Delhi NCR',t:22,ic:'🌤️',desc:'Pleasant Breeze',h:'45%',w:'8 km/h',u:'Low',c:'Layer',adv:'Perfect weather for layering! Try a light jacket over a cotton kurta for an Indo-western vibe.'},
+  {city:'Bangalore, KA',t:20,ic:'🌧️',desc:'Light Rain',h:'82%',w:'15 km/h',u:'Low',c:'Dry',adv:'Rainy day! Quick-dry fabrics are your friend. Avoid heavy silk. Dark trousers with a waterproof layer.'},
+];
+let wi=0;
+function nextW(){wi=(wi+1)%wD.length;const d=wD[wi];document.getElementById('wic').textContent=d.ic;document.getElementById('wcity').textContent=d.city;document.getElementById('wtemp').innerHTML=d.t+'<small>°C</small>';document.getElementById('wdesc').textContent=d.desc;document.getElementById('wh').textContent=d.h;document.getElementById('ww').textContent=d.w;document.getElementById('wu').textContent=d.u;document.getElementById('wc').textContent=d.c;document.getElementById('wadv').textContent=d.adv;toast('📍 '+d.city)}
+
+/* ═══════════════════════════════════════════════════════
+   VOICE ASSISTANT
+═══════════════════════════════════════════════════════ */
+let vOpen=false;
+function toggleVoice(){vOpen=!vOpen;document.getElementById('vpanel').classList.toggle('open',vOpen);if(vOpen)startVoice()}
+const vCmds={shop:()=>document.getElementById('products').scrollIntoView({behavior:'smooth'}),cart:toggleCart,spin:()=>openM('spin'),tryon:()=>openM('tryon'),dark:toggleDark,light:()=>{if(dark)toggleDark()}};
+function vcmd(k){if(vCmds[k])vCmds[k]();document.getElementById('vtxt').textContent='Done: "'+k+'"'}
+function startVoice(){
+  if(!('webkitSpeechRecognition'in window||'SpeechRecognition'in window)){document.getElementById('vtxt').textContent='Voice not supported — use quick commands below';return}
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const r=new SR();r.lang='en-IN';
+  document.getElementById('vtxt').textContent='🎙️ Listening...';
+  document.getElementById('vfab').classList.add('listen');
+  r.onresult=e=>{const t=e.results[0][0].transcript.toLowerCase();document.getElementById('vtxt').textContent='"'+t+'"';document.getElementById('vfab').classList.remove('listen');const k=Object.keys(vCmds).find(k=>t.includes(k));if(k)vCmds[k]()};
+  r.onerror=()=>{document.getElementById('vtxt').textContent='Could not hear — use quick commands below';document.getElementById('vfab').classList.remove('listen')};
+  r.start();
+}
+
+/* ═══════════════════════════════════════════════════════
+   CHATBOT
+═══════════════════════════════════════════════════════ */
+let chatOpen=false;
+const aiR={
+  today:[()=>{const s=getSlot();return`Based on today's ${s.name} (34°C ☀️):\n👕 Light cotton kurta\n🩱 Breathable coord set\n🎨 Cream, lavender, white\n\nCurrent deal: Use ${s.code} for ${s.pct}!`}],
+  wedding:['For weddings:\n👑 Men: Sherwani, Pathani\n💃 Women: Lehenga, Anarkali, Saree\n\nBridal or guest? I can refine!'],
+  offer:[()=>{const s=getSlot();return`🎉 Time-based deal: ${s.pct} OFF — Use: ${s.code}\n\n🎡 Spin the wheel for bonus rewards!\n💜 Register for exclusive member prices.`}],
+  size:['Share your chest/bust measurement in inches and I\'ll find your perfect VASTRA size! Generally:\nXS: 32" | S: 34" | M: 36" | L: 38" | XL: 40" | XXL: 42"'],
+  default:['I can help with outfits, weather fashion, offers & size guidance! 💜','Ask me: "today\'s outfit", "wedding ideas", "current offers" or "size help"'],
+};
+function toggleChat(){chatOpen=!chatOpen;document.getElementById('cpanel').classList.toggle('open',chatOpen);document.getElementById('cfab').textContent=chatOpen?'✕':'💬'}
+function sendChat(){const inp=document.getElementById('cinp');const txt=inp.value.trim();if(!txt)return;addM(txt,'u');inp.value='';const td=addTyping();setTimeout(()=>{td.remove();const k=Object.keys(aiR).find(k=>txt.toLowerCase().includes(k))||'default';const rs=aiR[k];const r=typeof rs[0]==='function'?rs[0]():rs[Math.floor(Math.random()*rs.length)];addM(r,'b')},900+Math.random()*500)}
+function sendQ(t){addM(t,'u');document.getElementById('cinp').value=t;sendChat()}
+function addM(txt,type){const div=document.createElement('div');div.className='cm '+type;const now=new Date();const t=now.getHours()+':'+(now.getMinutes()<10?'0':'')+now.getMinutes();div.innerHTML=`<div class="cb">${txt.replace(/\n/g,'<br>')}</div><div class="ct">${t}</div>`;document.getElementById('cmsgs').appendChild(div);document.getElementById('cmsgs').scrollTop=9999}
+function addTyping(){const d=document.createElement('div');d.className='cm b';d.innerHTML='<div class="cb"><div class="tdots"><div class="td"></div><div class="td"></div><div class="td"></div></div></div>';document.getElementById('cmsgs').appendChild(d);document.getElementById('cmsgs').scrollTop=9999;return d}
+
+/* ═══════════════════════════════════════════════════════
+   I18N
+═══════════════════════════════════════════════════════ */
+const i18n={
+  en:{brand:'VASTRA'},
+  hi:{brand:'वास्त्र'},
+  mr:{brand:'वस्त्र'},
+};
+function setLang(l,btn){
+  document.querySelectorAll('.lbtn').forEach(b=>b.classList.remove('on'));btn.classList.add('on');
+  toast('🌐 '+(l==='en'?'English':l==='hi'?'हिंदी':'मराठी'));
+}
+
+/* ═══════════════════════════════════════════════════════
+   TOAST
+═══════════════════════════════════════════════════════ */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.opacity='1';t.style.transform='translateX(-50%) translateY(0)';clearTimeout(t._t);t._t=setTimeout(()=>{t.style.opacity='0';t.style.transform='translateX(-50%) translateY(60px)'},2800)}
+
+/* ═══════════════════════════════════════════════════════
+   INIT
+═══════════════════════════════════════════════════════ */
+// Draw initial wheel
+setTimeout(()=>drawWheel(),100);
+// Stagger product card reveals
+function staggerCards(){
+  document.querySelectorAll('.pc').forEach((c,i)=>{
+    c.style.opacity='0';c.style.transform='translateY(24px)';
+    setTimeout(()=>{c.style.transition='opacity .5s ease, transform .5s ease';c.style.opacity='1';c.style.transform='translateY(0)'},i*80);
+  });
+}
+staggerCards();
+// 3D tilt on product cards (desktop)
+document.addEventListener('mousemove',e=>{
+  document.querySelectorAll('.pc').forEach(card=>{
+    const r=card.getBoundingClientRect();
+    if(e.clientX>r.left&&e.clientX<r.right&&e.clientY>r.top&&e.clientY<r.bottom){
+      const x=((e.clientX-r.left)/r.width-.5)*8;
+      const y=((e.clientY-r.top)/r.height-.5)*8;
+      card.style.transform=`translateY(-8px) scale(1.02) rotateY(${x}deg) rotateX(${-y}deg)`;
+    }else{
+      card.style.transform='';
+    }
+  });
+});
+</script>
+</body>
+</html>
